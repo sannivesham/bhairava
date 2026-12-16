@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Sri Kala Bhairava Devasthanam Emblem">
+  <rect width="64" height="64" rx="14" fill="#3E236B"/>
+  <rect x="4" y="4" width="56" height="56" rx="11" fill="none" stroke="#C6A45A" stroke-width="1.5"/>
+  <!-- Stylized Sacred Temple Gopuram / Kalasha Motif -->
+  <path d="M32 10 L35 16 L29 16 Z" fill="#C6A45A"/>
+  <circle cx="32" cy="19" r="2.2" fill="#E7D3A1"/>
+  <path d="M22 25 C22 21, 42 21, 42 25 L45 34 L19 34 Z" fill="none" stroke="#C6A45A" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M17 34 L47 34 L49 48 L15 48 Z" fill="none" stroke="#E7D3A1" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M27 48 L27 39 C27 36.2 37 36.2 37 39 L37 48" fill="none" stroke="#C6A45A" stroke-width="1.8"/>
+  <line x1="13" y1="51" x2="51" y2="51" stroke="#C6A45A" stroke-width="2" stroke-linecap="round"/>
+</svg>
