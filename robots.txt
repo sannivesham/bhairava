@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-# Update the Sitemap URL once your custom Netlify domain is connected
-# Sitemap: https://your-temple-domain.netlify.app/sitemap.xml
+Sitemap: https://bhairava.sannivesham.com/sitemap.xml
