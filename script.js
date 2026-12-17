@@ -17,7 +17,7 @@
     // Example: 'https://www.youtube.com/watch?v=YOUR_STREAM_ID'
     liveDarshanExternalUrl: '',
     // Example: 'https://maps.google.com/?q=...'
-    directionsUrl: '',
+    directionsUrl: 'https://maps.app.goo.gl/SZaeNopf6HBZxTSR7?g_st=aw',
     // Example: 'https://www.google.com/maps/embed?pb=...'
     googleMapsEmbedUrl: ''
   };
@@ -281,6 +281,9 @@
       'contact.mapTitle': 'Google Maps Location',
       'contact.mapPlaceholder':
         'An interactive Google Maps embed will appear here once the verified temple location is supplied. No approximate or unrelated map is shown.',
+      'contact.mapReady':
+        'Official Google Maps directions link is connected. Tap below to open the temple location directly in Google Maps.',
+      'contact.openMapBtn': 'Open in Google Maps',
 
       'footer.coTemple': 'Featuring Sri Kalika Matha Temple • శ్రీ కాళికా మాత ఆలయం',
       'footer.blessing': 'May peace, devotion, and auspiciousness grace every devotee.',
@@ -296,14 +299,22 @@
       'mobile.hero.intro':
         'Featuring Sri Kalika Matha Temple • A serene sanctuary of devotion, sacred tradition, and spiritual peace.',
       'mobile.hero.cta': 'Explore Temple',
-      'mobile.exploreTemples.title': 'Explore Our Temple',
+      'mobile.exploreTemples.title': 'Our Temples',
       'mobile.exploreTemples.bhairavaIntro':
-        'Discover the presiding sanctum of Sri Kala Bhairava, religious significance, and sanctum guidelines.',
+        'Presiding sanctum of Sri Kala Bhairava. View deity details and temple timings.',
       'mobile.exploreTemples.kalikaIntro':
-        'Explore the sacred Mother shrine of Sri Kalika Matha, Devi significance, and worship traditions.',
+        'Sacred shrine of Sri Kalika Matha. Explore Goddess details and worship info.',
       'mobile.viewMore': 'View More →',
+      'mobile.clickHere': 'Click here',
+      'mobile.photoNext': 'Next →',
       'mobile.exploreSections.kicker': 'Devotee Services',
-      'mobile.exploreSections.title': 'Explore Other Sections',
+      'mobile.exploreSections.title': 'Temple Services & Gallery',
+      'mobile.boxes.darshan': 'Check morning, evening, and special darshan schedules.',
+      'mobile.boxes.poojas': 'View daily poojas, abhishekam, and archana details.',
+      'mobile.boxes.festivals': 'Explore annual festivals and special pooja occasions.',
+      'mobile.boxes.live': 'Access live darshan broadcast updates when available.',
+      'mobile.boxes.donations': 'Official temple donation details will be updated here.',
+      'mobile.boxes.contact': 'Open the temple Google Maps location or view contact details.',
       'mobile.cards.history': 'Temple History',
       'mobile.cards.gallery': 'Photo Gallery',
       'mobile.cards.contact': 'Contact & Location',
@@ -572,6 +583,9 @@
       'contact.mapTitle': 'గూగుల్ మ్యాప్స్ స్థానం',
       'contact.mapPlaceholder':
         'ఆలయ ప్రామాణిక స్థానం అందిన తర్వాత ఇక్కడ గూగుల్ మ్యాప్ ప్రదర్శించబడుతుంది. అంచనా లేదా సంబంధం లేని మ్యాప్‌లు చూపబడవు.',
+      'contact.mapReady':
+        'అధికారిక గూగుల్ మ్యాప్స్ లింక్ జతచేయబడింది. గూగుల్ మ్యాప్స్‌లో ఆలయ స్థానాన్ని చూడటానికి క్రింద నొక్కండి.',
+      'contact.openMapBtn': 'గూగుల్ మ్యాప్స్‌లో తెరవండి',
 
       'footer.coTemple': 'శ్రీ కాళికా మాత ఆలయంతో • Sri Kalika Matha Temple',
       'footer.blessing': 'ప్రతి భక్తునిపై శాంతి, భక్తి మరియు శుభములు వర్షించుగాక.',
@@ -587,14 +601,22 @@
       'mobile.hero.intro':
         'శ్రీ కాళికా మాత ఆలయంతో • భక్తి, సనాతన సంప్రదాయం మరియు ఆధ్యాత్మిక శాంతికి నిలయమైన పవిత్ర క్షేత్రం.',
       'mobile.hero.cta': 'ఆలయాన్ని అన్వేషించండి',
-      'mobile.exploreTemples.title': 'మా ఆలయ సన్నిధులు',
+      'mobile.exploreTemples.title': 'ఆలయ సన్నిధులు',
       'mobile.exploreTemples.bhairavaIntro':
-        'శ్రీ కాలభైరవ స్వామి ప్రధాన సన్నిధి, ఆధ్యాత్మిక విశిష్టత మరియు దర్శన వివరాలను తెలుసుకోండి.',
+        'శ్రీ కాలభైరవ స్వామి ప్రధాన సన్నిధి, విశేషాలు మరియు దర్శన వివరాలు చూడండి.',
       'mobile.exploreTemples.kalikaIntro':
-        'శ్రీ కాళికా మాత ఆలయ విశిష్టత, అమ్మవారి కృప మరియు సంప్రదాయ ఆరాధన వివరాలను చూడండి.',
+        'శ్రీ కాళికా మాత ఆలయ విశిష్టత మరియు అమ్మవారి పూజా వివరాలు చూడండి.',
       'mobile.viewMore': 'మరిన్ని వివరాలు →',
+      'mobile.clickHere': 'ఇక్కడ క్లిక్ చేయండి',
+      'mobile.photoNext': 'తదుపరి →',
       'mobile.exploreSections.kicker': 'భక్తుల సేవలు',
-      'mobile.exploreSections.title': 'ఇతర విభాగాలు',
+      'mobile.exploreSections.title': 'ఆలయ సేవలు & చిత్రమాలిక',
+      'mobile.boxes.darshan': 'ఉదయం, సాయంత్రం మరియు ప్రత్యేక దర్శన సమయాలు చూడండి.',
+      'mobile.boxes.poojas': 'నిత్య పూజలు, అభిషేకం మరియు అర్చన వివరాలు చూడండి.',
+      'mobile.boxes.festivals': 'ఆలయ ఉత్సవాలు మరియు ప్రత్యేక పూజా దినాలు చూడండి.',
+      'mobile.boxes.live': 'ప్రత్యక్ష దర్శనం ప్రసార వివరాలు అందుబాటులో ఉన్నప్పుడు చూడండి.',
+      'mobile.boxes.donations': 'అధికారిక ఆలయ విరాళాల వివరాలు ఇక్కడ చూడండి.',
+      'mobile.boxes.contact': 'ఆలయ గూగుల్ మ్యాప్స్ స్థానం లేదా సంప్రదింపు వివరాలు చూడండి.',
       'mobile.cards.history': 'ఆలయ చరిత్ర',
       'mobile.cards.gallery': 'చిత్రమాలిక',
       'mobile.cards.contact': 'సంప్రదింపు & స్థానం',
@@ -659,6 +681,11 @@
     // Update active lightbox caption if currently open
     if (lightbox && !lightbox.hidden) {
       renderLightboxSlide();
+    }
+
+    // Update mobile single photo preview caption if present
+    if (typeof renderMobilePhotoCard === 'function') {
+      renderMobilePhotoCard();
     }
   }
 
@@ -989,13 +1016,72 @@
 
     const dirBtn = document.getElementById('directions-btn');
     const dirFeedback = document.getElementById('directions-feedback');
-    if (dirBtn) {
+    if (dirBtn && dirBtn.tagName === 'BUTTON') {
       dirBtn.addEventListener('click', () => {
         if (TEMPLE_CONFIG.directionsUrl) {
           window.open(TEMPLE_CONFIG.directionsUrl, '_blank', 'noopener,noreferrer');
         } else if (dirFeedback) {
           dirFeedback.textContent = getText('contact.directionsPending');
         }
+      });
+    }
+  }
+
+  /* ==================== MOBILE SINGLE PHOTO PREVIEW ==================== */
+  let mobilePhotoIndex = 0;
+
+  function renderMobilePhotoCard() {
+    const box = document.getElementById('m-photo-box');
+    const galleryItems = document.querySelectorAll('#gallery-grid .gallery-item');
+    if (!box || !galleryItems.length) return;
+
+    const item = galleryItems[mobilePhotoIndex];
+    const sourceImg = item.querySelector('img');
+    const captionKey = item.getAttribute('data-caption-key');
+    const caption = getText(captionKey) || (sourceImg ? sourceImg.alt : '');
+    const fileLabel = item.querySelector('.placeholder-file');
+
+    const previewFrame = document.getElementById('m-photo-frame');
+    const previewImg = document.getElementById('m-photo-img');
+    const previewCount = document.getElementById('m-photo-count');
+    const previewCaption = document.getElementById('m-photo-caption');
+    const placeholderTitle = document.getElementById('m-photo-placeholder-title');
+    const placeholderFile = document.getElementById('m-photo-placeholder-file');
+
+    if (previewCount) previewCount.textContent = `${mobilePhotoIndex + 1} / ${galleryItems.length}`;
+    if (previewCaption) previewCaption.textContent = caption;
+    if (placeholderTitle) placeholderTitle.textContent = caption;
+    if (placeholderFile && fileLabel) placeholderFile.textContent = fileLabel.textContent.trim();
+
+    if (previewImg && sourceImg && previewFrame) {
+      previewFrame.classList.remove('is-placeholder');
+      previewImg.src = sourceImg.getAttribute('src');
+      previewImg.alt = caption;
+      if (previewImg.complete && previewImg.naturalWidth === 0) {
+        previewFrame.classList.add('is-placeholder');
+      }
+    }
+  }
+
+  function initMobilePhotoPreview() {
+    const box = document.getElementById('m-photo-box');
+    const nextBtn = document.getElementById('m-photo-next');
+    const openBtn = document.getElementById('m-photo-open');
+    const galleryItems = Array.from(document.querySelectorAll('#gallery-grid .gallery-item'));
+    if (!box || !galleryItems.length) return;
+
+    renderMobilePhotoCard();
+
+    if (nextBtn) {
+      nextBtn.addEventListener('click', () => {
+        mobilePhotoIndex = (mobilePhotoIndex + 1) % galleryItems.length;
+        renderMobilePhotoCard();
+      });
+    }
+
+    if (openBtn) {
+      openBtn.addEventListener('click', () => {
+        openLightbox(galleryItems[mobilePhotoIndex]);
       });
     }
   }
@@ -1031,6 +1117,7 @@
     initLanguageSwitcher();
     initNavigation();
     initGallery();
+    initMobilePhotoPreview();
     initConfiguredEmbedsAndActions();
     initScrollReveal();
   });

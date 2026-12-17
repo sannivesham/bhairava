@@ -202,12 +202,11 @@
         </div>
       </section>
 
-      <!-- Mobile: Explore Our Temple -->
+      <!-- Mobile: Our Temples (Simple Name + 1-2 lines + View More) -->
       <section class="m-section m-section-ivory" id="mobile-explore-temples" aria-labelledby="m-temples-heading">
         <div class="container">
           <header class="m-section-header">
-            <p class="m-kicker" data-i18n="deities.kicker">Sacred Sanctums</p>
-            <h2 class="m-section-title" id="m-temples-heading" data-i18n="mobile.exploreTemples.title">Explore Our Temple</h2>
+            <h2 class="m-section-title" id="m-temples-heading" data-i18n="mobile.exploreTemples.title">Our Temples</h2>
           </header>
 
           <div class="m-temple-cards">
@@ -231,7 +230,7 @@
                 <p class="m-temple-te" lang="te">శ్రీ కాలభైరవ దేవస్థానం</p>
                 <h3 data-i18n="about.bhairavaTitle">Sri Kala Bhairava Devasthanam</h3>
                 <p data-i18n="mobile.exploreTemples.bhairavaIntro">
-                  Discover the presiding sanctum of Sri Kala Bhairava, religious significance, and sanctum guidelines.
+                  Presiding sanctum of Sri Kala Bhairava. View deity details and temple timings.
                 </p>
                 <a href="pages/kala-bhairava.html" class="btn btn-outline m-view-btn" data-i18n="mobile.viewMore">View More &rarr;</a>
               </div>
@@ -257,7 +256,7 @@
                 <p class="m-temple-te" lang="te">శ్రీ కాళికా మాత ఆలయం</p>
                 <h3 data-i18n="about.kalikaTitle">Sri Kalika Matha Temple</h3>
                 <p data-i18n="mobile.exploreTemples.kalikaIntro">
-                  Explore the sacred Mother shrine of Sri Kalika Matha, Devi significance, and worship traditions.
+                  Sacred shrine of Sri Kalika Matha. Explore Goddess details and worship info.
                 </p>
                 <a href="pages/kalika-matha.html" class="btn btn-outline m-view-btn" data-i18n="mobile.viewMore">View More &rarr;</a>
               </div>
@@ -266,118 +265,92 @@
         </div>
       </section>
 
-      <!-- Mobile: Explore Other Sections -->
+      <!-- Mobile: Single-Box Temple Sections + One Photo Card -->
       <section class="m-section m-section-lavender" id="mobile-explore-sections" aria-labelledby="m-sections-heading">
         <div class="container">
           <header class="m-section-header">
-            <p class="m-kicker" data-i18n="mobile.exploreSections.kicker">Devotee Services</p>
-            <h2 class="m-section-title" id="m-sections-heading" data-i18n="mobile.exploreSections.title">Explore Other Sections</h2>
+            <h2 class="m-section-title" id="m-sections-heading" data-i18n="mobile.exploreSections.title">Temple Services &amp; Gallery</h2>
           </header>
 
-          <div class="m-hub-grid">
-            <a href="pages/about.html" class="m-hub-card">
-              <figure class="image-frame aspect-4x3">
-                <img src="assets/images/temple-about.jpg" alt="Temple History and About" loading="lazy" onerror="this.closest('.image-frame').classList.add('is-placeholder')" />
+          <!-- One Featured Photo Card + Next Control (Opens in Lightbox Box) -->
+          <article class="m-photo-box" id="m-photo-box" style="margin-bottom: 1rem;">
+            <button type="button" class="m-photo-trigger" id="m-photo-open" aria-label="Open temple photograph in viewer">
+              <figure class="image-frame aspect-16x10" id="m-photo-frame">
+                <img
+                  src="assets/images/temple-architecture.jpg"
+                  alt="Temple Architecture"
+                  id="m-photo-img"
+                  loading="lazy"
+                  onerror="this.closest('.image-frame').classList.add('is-placeholder')"
+                />
                 <div class="image-placeholder" aria-hidden="true">
-                  <span class="placeholder-title" data-i18n="mobile.cards.history">Temple History</span>
+                  <span class="placeholder-title" id="m-photo-placeholder-title" data-i18n="gallery.items.arch">Temple Architecture</span>
+                  <code class="placeholder-file" id="m-photo-placeholder-file">temple-architecture.jpg</code>
                 </div>
               </figure>
-              <span class="m-hub-card-label">
-                <span data-i18n="mobile.cards.history">Temple History</span>
-                <span class="m-card-arrow" aria-hidden="true">&rarr;</span>
-              </span>
-            </a>
+            </button>
+            <div class="m-photo-bar">
+              <div class="m-photo-meta">
+                <span class="m-photo-count" id="m-photo-count">1 / 8</span>
+                <p class="m-photo-caption" id="m-photo-caption" data-i18n="gallery.items.arch">Temple Architecture</p>
+              </div>
+              <div class="m-photo-controls">
+                <button type="button" class="btn btn-outline" id="m-photo-next" data-i18n="mobile.photoNext">Next &rarr;</button>
+                <a href="pages/gallery.html" class="btn btn-primary" data-i18n="mobile.clickHere">Click here</a>
+              </div>
+            </div>
+          </article>
 
-            <a href="pages/darshan.html" class="m-hub-card">
-              <figure class="image-frame aspect-4x3">
-                <img src="assets/images/temple-entrance.jpg" alt="Darshan Timings" loading="lazy" onerror="this.closest('.image-frame').classList.add('is-placeholder')" />
-                <div class="image-placeholder" aria-hidden="true">
-                  <span class="placeholder-title" data-i18n="nav.timings">Darshan Timings</span>
-                </div>
-              </figure>
-              <span class="m-hub-card-label">
-                <span data-i18n="nav.timings">Darshan Timings</span>
-                <span class="m-card-arrow" aria-hidden="true">&rarr;</span>
-              </span>
-            </a>
+          <!-- One Box Each for Key Sections -->
+          <div class="m-simple-stack">
+            <article class="m-simple-box">
+              <h3 data-i18n="nav.timings">Darshan Timings</h3>
+              <p data-i18n="mobile.boxes.darshan">Check morning, evening, and special darshan schedules.</p>
+              <div class="m-box-actions">
+                <a href="pages/darshan.html" class="btn btn-outline" data-i18n="mobile.clickHere">Click here</a>
+              </div>
+            </article>
 
-            <a href="pages/poojas-sevas.html" class="m-hub-card">
-              <figure class="image-frame aspect-4x3">
-                <img src="assets/images/temple-pooja.jpg" alt="Poojas and Sevas" loading="lazy" onerror="this.closest('.image-frame').classList.add('is-placeholder')" />
-                <div class="image-placeholder" aria-hidden="true">
-                  <span class="placeholder-title" data-i18n="nav.poojas">Poojas &amp; Sevas</span>
-                </div>
-              </figure>
-              <span class="m-hub-card-label">
-                <span data-i18n="nav.poojas">Poojas &amp; Sevas</span>
-                <span class="m-card-arrow" aria-hidden="true">&rarr;</span>
-              </span>
-            </a>
+            <article class="m-simple-box">
+              <h3 data-i18n="nav.poojas">Poojas &amp; Sevas</h3>
+              <p data-i18n="mobile.boxes.poojas">View daily poojas, abhishekam, and archana details.</p>
+              <div class="m-box-actions">
+                <a href="pages/poojas-sevas.html" class="btn btn-outline" data-i18n="mobile.clickHere">Click here</a>
+              </div>
+            </article>
 
-            <a href="pages/festivals.html" class="m-hub-card">
-              <figure class="image-frame aspect-4x3">
-                <img src="assets/images/temple-festival.jpg" alt="Festivals" loading="lazy" onerror="this.closest('.image-frame').classList.add('is-placeholder')" />
-                <div class="image-placeholder" aria-hidden="true">
-                  <span class="placeholder-title" data-i18n="nav.festivals">Festivals</span>
-                </div>
-              </figure>
-              <span class="m-hub-card-label">
-                <span data-i18n="nav.festivals">Festivals</span>
-                <span class="m-card-arrow" aria-hidden="true">&rarr;</span>
-              </span>
-            </a>
+            <article class="m-simple-box">
+              <h3 data-i18n="nav.festivals">Festivals</h3>
+              <p data-i18n="mobile.boxes.festivals">Explore annual festivals and special pooja occasions.</p>
+              <div class="m-box-actions">
+                <a href="pages/festivals.html" class="btn btn-outline" data-i18n="mobile.clickHere">Click here</a>
+              </div>
+            </article>
 
-            <a href="pages/gallery.html" class="m-hub-card">
-              <figure class="image-frame aspect-4x3">
-                <img src="assets/images/temple-gallery-01.jpg" alt="Photo Gallery" loading="lazy" onerror="this.closest('.image-frame').classList.add('is-placeholder')" />
-                <div class="image-placeholder" aria-hidden="true">
-                  <span class="placeholder-title" data-i18n="mobile.cards.gallery">Photo Gallery</span>
-                </div>
-              </figure>
-              <span class="m-hub-card-label">
-                <span data-i18n="mobile.cards.gallery">Photo Gallery</span>
-                <span class="m-card-arrow" aria-hidden="true">&rarr;</span>
-              </span>
-            </a>
+            <article class="m-simple-box">
+              <h3 data-i18n="nav.live">Live Darshan</h3>
+              <p data-i18n="mobile.boxes.live">Access live darshan broadcast updates when available.</p>
+              <div class="m-box-actions">
+                <a href="pages/live-darshan.html" class="btn btn-outline" data-i18n="mobile.clickHere">Click here</a>
+              </div>
+            </article>
 
-            <a href="pages/live-darshan.html" class="m-hub-card">
-              <figure class="image-frame aspect-4x3">
-                <img src="assets/images/temple-interior.jpg" alt="Live Darshan" loading="lazy" onerror="this.closest('.image-frame').classList.add('is-placeholder')" />
-                <div class="image-placeholder" aria-hidden="true">
-                  <span class="placeholder-title" data-i18n="nav.live">Live Darshan</span>
-                </div>
-              </figure>
-              <span class="m-hub-card-label">
-                <span data-i18n="nav.live">Live Darshan</span>
-                <span class="m-card-arrow" aria-hidden="true">&rarr;</span>
-              </span>
-            </a>
+            <article class="m-simple-box">
+              <h3 data-i18n="donations.offeringTitle">Temple Donations</h3>
+              <p data-i18n="mobile.boxes.donations">Official temple donation details will be updated here.</p>
+              <div class="m-box-actions">
+                <a href="pages/donations.html" class="btn btn-outline" data-i18n="mobile.clickHere">Click here</a>
+              </div>
+            </article>
 
-            <a href="pages/donations.html" class="m-hub-card">
-              <figure class="image-frame aspect-4x3">
-                <img src="assets/images/temple-gallery-02.jpg" alt="Donations" loading="lazy" onerror="this.closest('.image-frame').classList.add('is-placeholder')" />
-                <div class="image-placeholder" aria-hidden="true">
-                  <span class="placeholder-title" data-i18n="nav.donations">Donations</span>
-                </div>
-              </figure>
-              <span class="m-hub-card-label">
-                <span data-i18n="nav.donations">Donations</span>
-                <span class="m-card-arrow" aria-hidden="true">&rarr;</span>
-              </span>
-            </a>
-
-            <a href="pages/contact.html" class="m-hub-card">
-              <figure class="image-frame aspect-4x3">
-                <img src="assets/images/temple-architecture.jpg" alt="Contact and Location" loading="lazy" onerror="this.closest('.image-frame').classList.add('is-placeholder')" />
-                <div class="image-placeholder" aria-hidden="true">
-                  <span class="placeholder-title" data-i18n="mobile.cards.contact">Contact &amp; Location</span>
-                </div>
-              </figure>
-              <span class="m-hub-card-label">
-                <span data-i18n="mobile.cards.contact">Contact &amp; Location</span>
-                <span class="m-card-arrow" aria-hidden="true">&rarr;</span>
-              </span>
-            </a>
+            <article class="m-simple-box">
+              <h3 data-i18n="mobile.cards.contact">Contact &amp; Location</h3>
+              <p data-i18n="mobile.boxes.contact">Open the temple Google Maps location or view contact details.</p>
+              <div class="m-box-actions">
+                <a href="https://maps.app.goo.gl/SZaeNopf6HBZxTSR7?g_st=aw" target="_blank" rel="noopener noreferrer" class="btn btn-primary" data-i18n="contact.directionsBtn">Get Directions</a>
+                <a href="pages/contact.html" class="btn btn-outline" data-i18n="mobile.clickHere">Click here</a>
+              </div>
+            </article>
           </div>
         </div>
       </section>
@@ -1139,12 +1112,12 @@
       </div>
     </section>
 
-    <!-- ==================== 9. DONATIONS & SEVA INFORMATION ==================== -->
+    <!-- ==================== 9. DONATIONS ==================== -->
     <section class="section section-ivory" id="donations" aria-labelledby="donations-heading">
       <div class="container">
         <header class="section-header reveal">
           <p class="section-kicker" data-i18n="donations.kicker">Sacred Contributions</p>
-          <h2 class="section-title" id="donations-heading" data-i18n="donations.title">Donations &amp; Seva Information</h2>
+          <h2 class="section-title" id="donations-heading" data-i18n="donations.offeringTitle">Temple Donations</h2>
           <p class="section-subtitle" data-i18n="donations.subtitle">
             Official banking and UPI particulars will be published solely after verification by the temple trust. Please verify all details directly with the temple office before making any offering.
           </p>
@@ -1194,35 +1167,6 @@
               </span>
             </div>
           </article>
-
-          <!-- Separate Seva Information Area -->
-          <article class="seva-info-card reveal">
-            <h3 data-i18n="donations.sevaInfoTitle">Seva Information</h3>
-            <p data-i18n="donations.sevaInfoDesc">
-              A dedicated guide for devotees wishing to participate in daily or special sevas at Sri Kala Bhairava Devasthanam and Sri Kalika Matha Temple.
-            </p>
-
-            <ul class="seva-info-list">
-              <li>
-                <strong data-i18n="donations.sevaPoints.sankalpamTitle">Sankalpam &amp; Gotram Details</strong>
-                <span data-i18n="donations.sevaPoints.sankalpamText">Guidance on providing devotee names and gotram at the temple seva counter will be updated.</span>
-              </li>
-              <li>
-                <strong data-i18n="donations.sevaPoints.samagriTitle">Pooja Samagri &amp; Attire</strong>
-                <span data-i18n="donations.sevaPoints.samagriText">Traditional attire recommendations and temple-specific pooja samagri instructions will be added here.</span>
-              </li>
-              <li>
-                <strong data-i18n="donations.sevaPoints.receiptTitle">Official Seva Receipts</strong>
-                <span data-i18n="donations.sevaPoints.receiptText">All authorized sevas and donations are recorded exclusively through official temple receipts.</span>
-              </li>
-              <li>
-                <strong data-i18n="donations.sevaPoints.enquiryTitle">Donation &amp; Seva Enquiry Contact</strong>
-                <span data-i18n="donations.sevaPoints.enquiryText">Contact phone and email for donation &amp; seva enquiries will be updated in the Contact section.</span>
-              </li>
-            </ul>
-
-            <a href="#contact" class="btn btn-outline" data-i18n="donations.contactBtn">Contact Temple Office</a>
-          </article>
         </div>
       </div>
     </section>
@@ -1270,23 +1214,24 @@
             </dl>
 
             <div class="contact-actions">
-              <button type="button" class="btn btn-primary" id="directions-btn" data-i18n="contact.directionsBtn">Get Directions</button>
+              <a href="https://maps.app.goo.gl/SZaeNopf6HBZxTSR7?g_st=aw" target="_blank" rel="noopener noreferrer" class="btn btn-primary" id="directions-btn" data-i18n="contact.directionsBtn">Get Directions</a>
             </div>
             <p class="contact-feedback" id="directions-feedback" role="status" aria-live="polite"></p>
           </div>
 
           <div class="map-card reveal">
             <div class="map-frame" id="map-container">
-              <!-- Replace with the verified Google Maps <iframe> once official coordinates are supplied -->
+              <!-- Replace with the verified Google Maps <iframe> once official embed URL is supplied -->
               <div class="map-placeholder">
                 <svg viewBox="0 0 64 64" width="52" height="52" fill="none" aria-hidden="true">
                   <path d="M32 8C22.6 8 15 15.6 15 25C15 37.8 32 56 32 56C32 56 49 37.8 49 25C49 15.6 41.4 8 32 8Z" stroke="#6841A5" stroke-width="1.8" />
                   <circle cx="32" cy="25" r="6" stroke="#C6A45A" stroke-width="1.8" />
                 </svg>
                 <h3 data-i18n="contact.mapTitle">Google Maps Location</h3>
-                <p data-i18n="contact.mapPlaceholder">
-                  An interactive Google Maps embed will appear here once the verified temple location is supplied. No approximate or unrelated map is shown.
+                <p data-i18n="contact.mapReady">
+                  Official Google Maps directions link is connected. Tap below to open the temple location directly in Google Maps.
                 </p>
+                <a href="https://maps.app.goo.gl/SZaeNopf6HBZxTSR7?g_st=aw" target="_blank" rel="noopener noreferrer" class="btn btn-outline" data-i18n="contact.openMapBtn">Open in Google Maps</a>
               </div>
             </div>
           </div>
