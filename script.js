@@ -327,26 +327,32 @@
       'mobile.visitKalika': 'Visit Sri Kalika Matha →',
       'mobile.visitBhairava': 'Visit Sri Kala Bhairava →',
 
-      'privacy.kicker': 'Website Policy',
+      'privacy.kicker': 'Website & App Policy',
       'privacy.title': 'Privacy Policy',
       'privacy.subtitle':
-        'How this informational portal for Sri Kala Bhairava Devasthanam and Sri Kalika Matha Temple handles visitor privacy.',
+        'How our official website and mobile app for Sri Kala Bhairava Devasthanam and Sri Kalika Matha Temple protect visitor and family privacy.',
       'privacy.updated': 'Effective Date: December 2026',
       'privacy.s1Title': '1. No Personal Data Collection',
       'privacy.s1Text':
-        'This website is a static informational portal for devotees. We do not require user accounts, logins, contact forms, or registration, and we do not collect, store, or sell personal information on any backend server.',
+        'Our website and mobile app serve as an informational portal for devotees. We do not require user accounts, logins, contact forms, or registration, and we do not collect, store, or sell personal information on any backend server.',
       'privacy.s2Title': '2. Browser Language Preference',
       'privacy.s2Text':
         'When you switch between English and Telugu, your selected language preference is saved locally inside your browser (localStorage) solely so pages stay in your chosen language. This preference never leaves your device.',
-      'privacy.s3Title': '3. Third-Party Services & External Links',
+      'privacy.s3Title': '3. Advertisements (Google AdMob — Child-Safe)',
       'privacy.s3Text':
-        'To display English and Telugu fonts, interactive temple maps, and directions, this website uses Google Fonts and embeds or links to Google Maps. When you load the embedded map or open external links (such as Google Maps or official broadcasts), those services operate under their own privacy policies.',
-      'privacy.s4Title': '4. Donations & Payments',
+        'Advertisements displayed in our app are provided by Google AdMob. All ads are configured to be child-safe, family-friendly, and appropriate for all ages in accordance with Google AdMob and child-directed advertising policies. Google AdMob may process limited, non-personal technical signals as governed by Google’s Privacy Policy to serve safe, compliant advertisements.',
+      'privacy.s4Title': '4. Safe for All Ages (App & Website)',
       'privacy.s4Text':
-        'This website does not process online payments or collect card, bank, or UPI credentials. Please verify any official temple banking or offering details directly with the temple office before making a contribution.',
-      'privacy.s5Title': '5. Policy Updates & Contact',
+        'Both our mobile application and official website are dedicated to devotional temple information and are completely safe for all ages, including children and families.',
+      'privacy.s5Title': '5. Third-Party Services & External Links',
       'privacy.s5Text':
-        'This policy may be updated as new official temple services are added. For any questions regarding temple information or this website, please visit our Location & Contact page.'
+        'To display English and Telugu fonts, interactive temple maps, and directions, this website uses Google Fonts and embeds or links to Google Maps. When you load the embedded map or open external links (such as Google Maps or official broadcasts), those services operate under their own privacy policies.',
+      'privacy.s6Title': '6. Donations & Payments',
+      'privacy.s6Text':
+        'This website does not process online payments or collect card, bank, or UPI credentials. Please verify any official temple banking or offering details directly with the temple office before making a contribution.',
+      'privacy.s7Title': '7. Policy Updates & Contact',
+      'privacy.s7Text':
+        'This policy may be updated as new official temple services are added. For any questions regarding temple information, our app, or this website, please visit our Location & Contact page.'
     },
 
     te: {
@@ -651,26 +657,32 @@
       'mobile.visitKalika': 'శ్రీ కాళికా మాత ఆలయానికి వెళ్లండి →',
       'mobile.visitBhairava': 'శ్రీ కాలభైరవ ఆలయానికి వెళ్లండి →',
 
-      'privacy.kicker': 'వెబ్‌సైట్ విధానం',
+      'privacy.kicker': 'వెబ్‌సైట్ & యాప్ విధానం',
       'privacy.title': 'గోప్యతా విధానం',
       'privacy.subtitle':
-        'శ్రీ కాలభైరవ దేవస్థానం మరియు శ్రీ కాళికా మాత ఆలయ సమాచార వెబ్‌సైట్ సందర్శకుల గోప్యతను ఎలా కాపాడుతుందో తెలిపే వివరాలు.',
+        'శ్రీ కాలభైరవ దేవస్థానం మరియు శ్రీ కాళికా మాత ఆలయ వెబ్‌సైట్ మరియు మొబైల్ యాప్ సందర్శకుల మరియు కుటుంబ గోప్యతను ఎలా కాపాడుతాయో తెలిపే వివరాలు.',
       'privacy.updated': 'అమలు తేదీ: డిసెంబర్ 2026',
       'privacy.s1Title': '1. వ్యక్తిగత సమాచార సేకరణ లేదు',
       'privacy.s1Text':
-        'ఈ వెబ్‌సైట్ భక్తుల కోసం రూపొందించబడిన స్థిర సమాచార వేదిక. ఇక్కడ ఖాతాలు, లాగిన్, సంప్రదింపు ఫారమ్‌లు లేదా రిజిస్ట్రేషన్ అవసరం లేదు మరియు మేము ఏ సర్వర్‌లోనూ వ్యక్తిగత సమాచారాన్ని సేకరించము లేదా నిల్వ చేయము.',
+        'మా వెబ్‌సైట్ మరియు మొబైల్ యాప్ భక్తుల కోసం రూపొందించబడిన సమాచార వేదిక. ఇక్కడ ఖాతాలు, లాగిన్, సంప్రదింపు ఫారమ్‌లు లేదా రిజిస్ట్రేషన్ అవసరం లేదు మరియు మేము ఏ సర్వర్‌లోనూ వ్యక్తిగత సమాచారాన్ని సేకరించము లేదా నిల్వ చేయము.',
       'privacy.s2Title': '2. బ్రౌజర్ భాషా ఎంపిక',
       'privacy.s2Text':
         'మీరు ఇంగ్లీష్ మరియు తెలుగు మధ్య మారినప్పుడు, మీరు ఎంచుకున్న భాష ఇతర పేజీలలో కూడా కొనసాగడానికి మీ బ్రౌజర్‌లో (localStorage) మాత్రమే తాత్కాలికంగా నిల్వ చేయబడుతుంది. ఈ వివరాలు మీ పరికరాన్ని దాటి బయటకు వెళ్లవు.',
-      'privacy.s3Title': '3. మూడవ పక్ష సేవలు & బాహ్య లింకులు',
+      'privacy.s3Title': '3. ప్రకటనలు (Google AdMob — పిల్లలకు సురక్షితమైనవి)',
       'privacy.s3Text':
-        'ఇంగ్లీష్ మరియు తెలుగు ఫాంట్లు, గూగుల్ మ్యాప్ మరియు దారి వివరాలను చూపించడానికి ఈ వెబ్‌సైట్ Google Fonts మరియు Google Maps ను ఉపయోగిస్తుంది. మీరు మ్యాప్ లేదా బాహ్య లింకులను తెరిచినప్పుడు ఆయా సేవల గోప్యతా విధానాలు వర్తిస్తాయి.',
-      'privacy.s4Title': '4. విరాళాలు & చెల్లింపులు',
+        'మా యాప్‌లో కనిపించే ప్రకటనలు Google AdMob ద్వారా అందించబడతాయి. అన్ని ప్రకటనలు పిల్లలకు సురక్షితమైనవి (child-safe), కుటుంబాలకు అనుకూలమైనవి మరియు అన్ని వయసుల వారికి తగినవిగా Google AdMob విధానాలకు అనుగుణంగా ఉంటాయి. సురక్షితమైన ప్రకటనలు చూపించడానికి Google తన గోప్యతా విధానానికి అనుగుణంగా పరిమిత సాంకేతిక సమాచారాన్ని మాత్రమే ఉపయోగించవచ్చు.',
+      'privacy.s4Title': '4. అన్ని వయసుల వారికి సురక్షితం (యాప్ & వెబ్‌సైట్)',
       'privacy.s4Text':
-        'ఈ వెబ్‌సైట్ ఆన్‌లైన్ చెల్లింపులను నిర్వహించదు మరియు బ్యాంకు, కార్డు లేదా UPI వివరాలను సేకరించదు. ఏదైనా విరాళం సమర్పించే ముందు ఆలయ కార్యాలయంలో నేరుగా వివరాలు నిర్ధారించుకోండి.',
-      'privacy.s5Title': '5. మార్పులు & సంప్రదింపు',
+        'మా మొబైల్ యాప్ మరియు అధికారిక వెబ్‌సైట్ రెండూ పవిత్రమైన ఆలయ సమాచారానికి అంకితమైనవి మరియు పిల్లలు, కుటుంబాలతో సహా అన్ని వయసుల వారికి పూర్తిగా సురక్షితమైనవి.',
+      'privacy.s5Title': '5. మూడవ పక్ష సేవలు & బాహ్య లింకులు',
       'privacy.s5Text':
-        'కొత్త ఆలయ సేవలు చేర్చబడినప్పుడు ఈ గోప్యతా విధానం నవీకరించబడవచ్చు. ఏవైనా ప్రశ్నల కోసం దయచేసి సంప్రదింపు విభాగాన్ని సందర్శించండి.'
+        'ఇంగ్లీష్ మరియు తెలుగు ఫాంట్లు, గూగుల్ మ్యాప్ మరియు దారి వివరాలను చూపించడానికి ఈ వెబ్‌సైట్ Google Fonts మరియు Google Maps ను ఉపయోగిస్తుంది. మీరు మ్యాప్ లేదా బాహ్య లింకులను తెరిచినప్పుడు ఆయా సేవల గోప్యతా విధానాలు వర్తిస్తాయి.',
+      'privacy.s6Title': '6. విరాళాలు & చెల్లింపులు',
+      'privacy.s6Text':
+        'ఈ వెబ్‌సైట్ ఆన్‌లైన్ చెల్లింపులను నిర్వహించదు మరియు బ్యాంకు, కార్డు లేదా UPI వివరాలను సేకరించదు. ఏదైనా విరాళం సమర్పించే ముందు ఆలయ కార్యాలయంలో నేరుగా వివరాలు నిర్ధారించుకోండి.',
+      'privacy.s7Title': '7. మార్పులు & సంప్రదింపు',
+      'privacy.s7Text':
+        'కొత్త ఆలయ సేవలు చేర్చబడినప్పుడు ఈ గోప్యతా విధానం నవీకరించబడవచ్చు. మా యాప్ లేదా వెబ్‌సైట్ గురించి ఏవైనా ప్రశ్నల కోసం దయచేసి సంప్రదింపు విభాగాన్ని సందర్శించండి.'
     }
   };
 
