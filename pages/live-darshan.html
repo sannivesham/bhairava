@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#3E236B" />
+  <title>Live Darshan | Sri Kala Bhairava Devasthanam</title>
+  <meta name="description" content="Official Live Darshan broadcast portal for Sri Kala Bhairava Devasthanam and Sri Kalika Matha Temple." />
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Noto+Sans+Telugu:wght@400;500;600;700&family=Noto+Serif+Telugu:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body class="subpage">
+  <a class="skip-link" href="#main-content" data-i18n="a11y.skip">Skip to main content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand" aria-label="Sri Kala Bhairava Devasthanam Home">
+        <span class="brand-emblem" aria-hidden="true">
+          <svg viewBox="0 0 40 40" width="38" height="38" fill="none">
+            <circle cx="20" cy="20" r="18.5" stroke="#C6A45A" stroke-width="1.4" />
+            <circle cx="20" cy="20" r="15" stroke="#6841A5" stroke-width="0.9" stroke-dasharray="2 2" />
+            <path d="M20 7L22.2 12H17.8L20 7Z" fill="#C6A45A" />
+            <path d="M13 18C13 15.2 27 15.2 27 18L29 24H11L13 18Z" stroke="#6841A5" stroke-width="1.5" stroke-linejoin="round" />
+            <path d="M10 24H30L31.5 31H8.5L10 24Z" stroke="#C6A45A" stroke-width="1.5" stroke-linejoin="round" />
+            <path d="M17 31V26.5C17 25 23 25 23 26.5V31" stroke="#6841A5" stroke-width="1.5" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-te" lang="te">శ్రీ కాలభైరవ దేవస్థానం</span>
+          <span class="brand-en">Sri Kala Bhairava Devasthanam</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="../index.html" class="nav-link" data-i18n="nav.home">Home</a></li>
+          <li><a href="about.html" class="nav-link" data-i18n="nav.about">About</a></li>
+          <li><a href="kala-bhairava.html" class="nav-link" data-i18n="nav.temples">Temples</a></li>
+          <li><a href="darshan.html" class="nav-link" data-i18n="nav.timings">Darshan Timings</a></li>
+          <li><a href="poojas-sevas.html" class="nav-link" data-i18n="nav.poojas">Poojas &amp; Sevas</a></li>
+          <li><a href="festivals.html" class="nav-link" data-i18n="nav.festivals">Festivals</a></li>
+          <li><a href="gallery.html" class="nav-link" data-i18n="nav.gallery">Gallery</a></li>
+          <li><a href="live-darshan.html" class="nav-link active" data-i18n="nav.live">Live Darshan</a></li>
+          <li><a href="contact.html" class="nav-link" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switcher" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">EN</button>
+          <span class="lang-divider" aria-hidden="true">|</span>
+          <button type="button" class="lang-btn" data-lang="te" lang="te" aria-pressed="false">తెలుగు</button>
+        </div>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Open navigation menu">
+          <span class="menu-bar"></span><span class="menu-bar"></span><span class="menu-bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+  <aside class="mobile-drawer" id="mobile-drawer" aria-hidden="true" aria-label="Mobile Navigation">
+    <div class="drawer-header">
+      <div class="drawer-brand">
+        <span class="brand-te" lang="te">శ్రీ కాలభైరవ దేవస్థానం</span>
+        <span class="brand-en">Sri Kala Bhairava Devasthanam</span>
+      </div>
+      <button type="button" class="drawer-close" id="drawer-close" aria-label="Close navigation menu">&times;</button>
+    </div>
+    <nav class="drawer-nav" aria-label="Mobile links">
+      <ul class="drawer-list">
+        <li><a href="../index.html" class="drawer-link" data-i18n="nav.home">Home</a></li>
+        <li><a href="about.html" class="drawer-link" data-i18n="mobile.nav.history">Temple History &amp; About</a></li>
+        <li><a href="kala-bhairava.html" class="drawer-link" data-i18n="about.bhairavaTitle">Sri Kala Bhairava Devasthanam</a></li>
+        <li><a href="kalika-matha.html" class="drawer-link" data-i18n="about.kalikaTitle">Sri Kalika Matha Temple</a></li>
+        <li><a href="darshan.html" class="drawer-link" data-i18n="nav.timings">Darshan Timings</a></li>
+        <li><a href="poojas-sevas.html" class="drawer-link" data-i18n="nav.poojas">Poojas &amp; Sevas</a></li>
+        <li><a href="festivals.html" class="drawer-link" data-i18n="nav.festivals">Festivals</a></li>
+        <li><a href="gallery.html" class="drawer-link" data-i18n="nav.gallery">Gallery</a></li>
+        <li><a href="live-darshan.html" class="drawer-link active" data-i18n="nav.live">Live Darshan</a></li>
+        <li><a href="donations.html" class="drawer-link" data-i18n="nav.donations">Donations</a></li>
+        <li><a href="contact.html" class="drawer-link" data-i18n="mobile.nav.contact">Contact &amp; Location</a></li>
+      </ul>
+    </nav>
+    <div class="drawer-footer">
+      <p class="drawer-lang-label" data-i18n="nav.languageLabel">Select Language</p>
+      <div class="lang-switcher drawer-lang-switcher" role="group" aria-label="Mobile language switcher">
+        <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">English</button>
+        <button type="button" class="lang-btn" data-lang="te" lang="te" aria-pressed="false">తెలుగు</button>
+      </div>
+    </div>
+  </aside>
+
+  <main id="main-content">
+    <div class="back-nav-bar">
+      <div class="container">
+        <a href="../index.html" class="back-link" data-i18n="mobile.backHome">&larr; Back to Home</a>
+      </div>
+    </div>
+
+    <section class="section section-deep-purple">
+      <div class="container">
+        <div class="live-grid">
+          <div class="live-info">
+            <span class="live-badge">
+              <span class="live-dot" aria-hidden="true"></span>
+              <span data-i18n="live.badge">Live Broadcast</span>
+            </span>
+            <h1 class="section-title section-title-light" data-i18n="live.title">Live Darshan</h1>
+            <p class="live-desc" data-i18n="live.desc">
+              Devotees wishing to join prayers remotely will be able to access official temple broadcasts here whenever live streaming is enabled by the Devasthanam.
+            </p>
+            <div class="live-actions">
+              <button type="button" class="btn btn-gold" id="watch-live-btn" data-i18n="live.watchBtn">Watch Live</button>
+              <a href="contact.html" class="btn btn-ghost-light" id="live-external-link" data-i18n="live.externalBtn">Official Stream Updates</a>
+            </div>
+            <p class="live-feedback" id="live-feedback" role="status" aria-live="polite"></p>
+          </div>
+
+          <div class="live-stage">
+            <div class="video-frame" id="live-video-container">
+              <div class="video-placeholder" id="live-video-placeholder">
+                <div class="video-emblem" aria-hidden="true">
+                  <svg viewBox="0 0 64 64" width="56" height="56" fill="none">
+                    <circle cx="32" cy="32" r="24" stroke="#C6A45A" stroke-width="1.5" />
+                    <path d="M27 22L43 32L27 42V22Z" stroke="#E7D3A1" stroke-width="1.8" stroke-linejoin="round" />
+                  </svg>
+                </div>
+                <p class="video-placeholder-title" data-i18n="live.placeholderTitle">Live Darshan link will be updated</p>
+                <p class="video-placeholder-sub" data-i18n="live.placeholderSub">
+                  No third-party or unofficial video is embedded. The official stream will appear here once supplied.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <p class="footer-te" lang="te">శ్రీ కాలభైరవ దేవస్థానం</p>
+          <p class="footer-en">Sri Kala Bhairava Devasthanam</p>
+          <p class="footer-co" data-i18n="footer.coTemple">Featuring Sri Kalika Matha Temple &bull; శ్రీ కాళికా మాత ఆలయం</p>
+        </div>
+        <div class="footer-links">
+          <h3 data-i18n="footer.quickLinks">Quick Links</h3>
+          <ul>
+            <li><a href="../index.html" data-i18n="nav.home">Home</a></li>
+            <li><a href="darshan.html" data-i18n="nav.timings">Darshan Timings</a></li>
+            <li><a href="gallery.html" data-i18n="nav.gallery">Gallery</a></li>
+            <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p data-i18n="footer.copyright">&copy; 2026 Sri Kala Bhairava Devasthanam. All rights reserved.</p>
+        <p class="footer-note" data-i18n="footer.closing">Subham Bhavatu &bull; శుభం భవతు</p>
+      </div>
+    </div>
+  </footer>
+
+  <nav class="mobile-bottom-nav" aria-label="Quick mobile navigation">
+    <a href="../index.html" class="bottom-nav-item">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><path d="M4 10.5L12 4L20 10.5V19.5C20 20.1 19.6 20.5 19 20.5H5C4.4 20.5 4 20.1 4 19.5V10.5Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" /><path d="M9.5 20.5V14.5H14.5V20.5" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" /></svg>
+      <span data-i18n="nav.home">Home</span>
+    </a>
+    <a href="../index.html#mobile-explore-temples" class="bottom-nav-item">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><path d="M12 3L14 7H10L12 3Z" stroke="currentColor" stroke-width="1.6" /><path d="M6.5 11C6.5 8.5 17.5 8.5 17.5 11L19 15H5L6.5 11Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" /><path d="M4 15H20V20.5H4V15Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" /></svg>
+      <span data-i18n="nav.temples">Temples</span>
+    </a>
+    <a href="darshan.html" class="bottom-nav-item">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.7" /><path d="M12 7.5V12.5L15.2 14.3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" /></svg>
+      <span data-i18n="mobile.bottom.darshan">Darshan</span>
+    </a>
+    <a href="contact.html" class="bottom-nav-item">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><path d="M12 21C12 21 18 15.2 18 10.2C18 6.8 15.3 4 12 4C8.7 4 6 6.8 6 10.2C6 15.2 12 21 12 21Z" stroke="currentColor" stroke-width="1.7" /><circle cx="12" cy="10" r="2.2" stroke="currentColor" stroke-width="1.7" /></svg>
+      <span data-i18n="nav.contact">Contact</span>
+    </a>
+  </nav>
+
+  <script src="../script.js"></script>
+</body>
+</html>

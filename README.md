@@ -9,12 +9,24 @@ A static, lightweight, bilingual (English & Telugu) temple website built with pu
 
 ```text
 kala-bhairava-temple/
-├── index.html          # Complete semantic page structure (all sections)
+├── index.html          # Responsive entry: Desktop full layout (>=900px) + Mobile App Hub (<=899px)
 ├── style.css           # Lavender, Deep Purple, Antique Gold & Ivory design system
 ├── script.js           # Bilingual EN/TE dictionary, gallery lightbox, placeholders, config
+├── CNAME               # Custom domain configuration (bhairava.sannivesham.com)
 ├── robots.txt          # Search engine crawl rules
-├── sitemap.xml         # Sitemap template (update domain before publishing)
+├── sitemap.xml         # Sitemap covering homepage and all subpages
 ├── README.md           # Maintenance, checklists, and Netlify deployment guide
+├── pages/              # Dedicated individual pages for mobile navigation & direct linking
+│   ├── about.html
+│   ├── kala-bhairava.html
+│   ├── kalika-matha.html
+│   ├── darshan.html
+│   ├── poojas-sevas.html
+│   ├── festivals.html
+│   ├── gallery.html
+│   ├── live-darshan.html
+│   ├── donations.html
+│   └── contact.html
 └── assets/
     ├── images/         # Place authentic temple photographs here (see checklist below)
     ├── icons/

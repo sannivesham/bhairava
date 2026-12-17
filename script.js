@@ -291,7 +291,28 @@
       'footer.phonePlaceholder': 'Phone: To be updated',
       'footer.locationLink': 'View Location & Map →',
       'footer.copyright': '© 2026 Sri Kala Bhairava Devasthanam. All rights reserved.',
-      'footer.closing': 'Subham Bhavatu • శుభం భవతు'
+      'footer.closing': 'Subham Bhavatu • శుభం భవతు',
+
+      'mobile.hero.intro':
+        'Featuring Sri Kalika Matha Temple • A serene sanctuary of devotion, sacred tradition, and spiritual peace.',
+      'mobile.hero.cta': 'Explore Temple',
+      'mobile.exploreTemples.title': 'Explore Our Temple',
+      'mobile.exploreTemples.bhairavaIntro':
+        'Discover the presiding sanctum of Sri Kala Bhairava, religious significance, and sanctum guidelines.',
+      'mobile.exploreTemples.kalikaIntro':
+        'Explore the sacred Mother shrine of Sri Kalika Matha, Devi significance, and worship traditions.',
+      'mobile.viewMore': 'View More →',
+      'mobile.exploreSections.kicker': 'Devotee Services',
+      'mobile.exploreSections.title': 'Explore Other Sections',
+      'mobile.cards.history': 'Temple History',
+      'mobile.cards.gallery': 'Photo Gallery',
+      'mobile.cards.contact': 'Contact & Location',
+      'mobile.nav.history': 'Temple History & About',
+      'mobile.nav.contact': 'Contact & Location',
+      'mobile.bottom.darshan': 'Darshan',
+      'mobile.backHome': '← Back to Home',
+      'mobile.visitKalika': 'Visit Sri Kalika Matha →',
+      'mobile.visitBhairava': 'Visit Sri Kala Bhairava →'
     },
 
     te: {
@@ -561,7 +582,28 @@
       'footer.phonePlaceholder': 'ఫోన్: త్వరలో నవీకరించబడుతుంది',
       'footer.locationLink': 'స్థానం & మ్యాప్ చూడండి →',
       'footer.copyright': '© 2026 శ్రీ కాలభైరవ దేవస్థానం. సర్వ హక్కులు ప్రత్యేకించబడినవి.',
-      'footer.closing': 'శుభం భవతు • Subham Bhavatu'
+      'footer.closing': 'శుభం భవతు • Subham Bhavatu',
+
+      'mobile.hero.intro':
+        'శ్రీ కాళికా మాత ఆలయంతో • భక్తి, సనాతన సంప్రదాయం మరియు ఆధ్యాత్మిక శాంతికి నిలయమైన పవిత్ర క్షేత్రం.',
+      'mobile.hero.cta': 'ఆలయాన్ని అన్వేషించండి',
+      'mobile.exploreTemples.title': 'మా ఆలయ సన్నిధులు',
+      'mobile.exploreTemples.bhairavaIntro':
+        'శ్రీ కాలభైరవ స్వామి ప్రధాన సన్నిధి, ఆధ్యాత్మిక విశిష్టత మరియు దర్శన వివరాలను తెలుసుకోండి.',
+      'mobile.exploreTemples.kalikaIntro':
+        'శ్రీ కాళికా మాత ఆలయ విశిష్టత, అమ్మవారి కృప మరియు సంప్రదాయ ఆరాధన వివరాలను చూడండి.',
+      'mobile.viewMore': 'మరిన్ని వివరాలు →',
+      'mobile.exploreSections.kicker': 'భక్తుల సేవలు',
+      'mobile.exploreSections.title': 'ఇతర విభాగాలు',
+      'mobile.cards.history': 'ఆలయ చరిత్ర',
+      'mobile.cards.gallery': 'చిత్రమాలిక',
+      'mobile.cards.contact': 'సంప్రదింపు & స్థానం',
+      'mobile.nav.history': 'ఆలయ చరిత్ర & వివరాలు',
+      'mobile.nav.contact': 'సంప్రదింపు & స్థానం',
+      'mobile.bottom.darshan': 'దర్శనం',
+      'mobile.backHome': '← ముఖపత్రానికి తిరిగి వెళ్లండి',
+      'mobile.visitKalika': 'శ్రీ కాళికా మాత ఆలయానికి వెళ్లండి →',
+      'mobile.visitBhairava': 'శ్రీ కాలభైరవ ఆలయానికి వెళ్లండి →'
     }
   };
 

@@ -110,7 +110,8 @@
     </div>
 
     <nav class="drawer-nav" aria-label="Mobile links">
-      <ul class="drawer-list">
+      <!-- Desktop/tablet drawer anchor links (>= 900px) -->
+      <ul class="drawer-list drawer-list-desktop">
         <li><a href="#home" class="drawer-link active" data-i18n="nav.home">Home</a></li>
         <li><a href="#about" class="drawer-link" data-i18n="nav.about">About</a></li>
         <li><a href="#temples" class="drawer-link" data-i18n="nav.temples">Temples</a></li>
@@ -121,6 +122,21 @@
         <li><a href="#live-darshan" class="drawer-link" data-i18n="nav.live">Live Darshan</a></li>
         <li><a href="#donations" class="drawer-link" data-i18n="nav.donations">Donations</a></li>
         <li><a href="#contact" class="drawer-link" data-i18n="nav.contact">Contact</a></li>
+      </ul>
+
+      <!-- Mobile dedicated subpage navigation (<= 899px) -->
+      <ul class="drawer-list drawer-list-mobile">
+        <li><a href="index.html" class="drawer-link active" data-i18n="nav.home">Home</a></li>
+        <li><a href="pages/about.html" class="drawer-link" data-i18n="mobile.nav.history">Temple History &amp; About</a></li>
+        <li><a href="pages/kala-bhairava.html" class="drawer-link" data-i18n="about.bhairavaTitle">Sri Kala Bhairava Devasthanam</a></li>
+        <li><a href="pages/kalika-matha.html" class="drawer-link" data-i18n="about.kalikaTitle">Sri Kalika Matha Temple</a></li>
+        <li><a href="pages/darshan.html" class="drawer-link" data-i18n="nav.timings">Darshan Timings</a></li>
+        <li><a href="pages/poojas-sevas.html" class="drawer-link" data-i18n="nav.poojas">Poojas &amp; Sevas</a></li>
+        <li><a href="pages/festivals.html" class="drawer-link" data-i18n="nav.festivals">Festivals</a></li>
+        <li><a href="pages/gallery.html" class="drawer-link" data-i18n="nav.gallery">Gallery</a></li>
+        <li><a href="pages/live-darshan.html" class="drawer-link" data-i18n="nav.live">Live Darshan</a></li>
+        <li><a href="pages/donations.html" class="drawer-link" data-i18n="nav.donations">Donations</a></li>
+        <li><a href="pages/contact.html" class="drawer-link" data-i18n="mobile.nav.contact">Contact &amp; Location</a></li>
       </ul>
     </nav>
 
@@ -135,6 +151,240 @@
 
   <!-- ==================== MAIN CONTENT ==================== -->
   <main id="main-content">
+
+    <!-- ==================== MOBILE APP-STYLE HUB (<= 899px) ==================== -->
+    <div class="mobile-hub" id="mobile-hub">
+      <!-- Mobile Compact Hero -->
+      <section class="m-hero" aria-labelledby="m-hero-title">
+        <div class="container">
+          <div class="m-hero-visual">
+            <figure class="image-frame aspect-16x10 m-hero-main-img">
+              <img
+                src="assets/images/kala-bhairava-hero.jpg"
+                alt="Sri Kala Bhairava Devasthanam Sacred Sanctum Photograph"
+                data-i18n-alt="images.heroMainAlt"
+                onerror="this.closest('.image-frame').classList.add('is-placeholder')"
+              />
+              <div class="image-placeholder" aria-hidden="true">
+                <svg class="placeholder-icon" viewBox="0 0 64 64" width="44" height="44" fill="none">
+                  <path d="M32 8L36 16H28L32 8Z" stroke="currentColor" stroke-width="1.6" />
+                  <path d="M18 24C18 19 46 19 46 24L50 35H14L18 24Z" stroke="currentColor" stroke-width="1.6" />
+                  <path d="M12 35H52V52H12V35Z" stroke="currentColor" stroke-width="1.6" />
+                </svg>
+                <span class="placeholder-title" data-i18n="images.heroMainLabel">Sri Kala Bhairava Hero Photograph</span>
+                <code class="placeholder-file">assets/images/kala-bhairava-hero.jpg</code>
+              </div>
+            </figure>
+
+            <div class="m-hero-inset">
+              <figure class="image-frame aspect-4x3">
+                <img
+                  src="assets/images/temple-architecture.jpg"
+                  alt="Sri Kala Bhairava Devasthanam Temple Architecture"
+                  data-i18n-alt="images.heroArchAlt"
+                  onerror="this.closest('.image-frame').classList.add('is-placeholder')"
+                />
+                <div class="image-placeholder" aria-hidden="true">
+                  <span class="placeholder-title" data-i18n="images.heroArchLabel">Temple Architecture</span>
+                </div>
+              </figure>
+            </div>
+          </div>
+
+          <div class="m-hero-body">
+            <p class="m-hero-te" lang="te">శ్రీ కాలభైరవ దేవస్థానం</p>
+            <h1 class="m-hero-title" id="m-hero-title" data-i18n="hero.title">Sri Kala Bhairava Devasthanam</h1>
+            <p class="m-hero-sub" data-i18n="mobile.hero.intro">
+              Featuring Sri Kalika Matha Temple &bull; A serene sanctuary of devotion, sacred tradition, and spiritual peace.
+            </p>
+            <a href="#mobile-explore-temples" class="btn btn-primary m-hero-cta" data-i18n="mobile.hero.cta">Explore Temple</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Mobile: Explore Our Temple -->
+      <section class="m-section m-section-ivory" id="mobile-explore-temples" aria-labelledby="m-temples-heading">
+        <div class="container">
+          <header class="m-section-header">
+            <p class="m-kicker" data-i18n="deities.kicker">Sacred Sanctums</p>
+            <h2 class="m-section-title" id="m-temples-heading" data-i18n="mobile.exploreTemples.title">Explore Our Temple</h2>
+          </header>
+
+          <div class="m-temple-cards">
+            <article class="m-temple-card">
+              <a href="pages/kala-bhairava.html" class="m-temple-media" aria-label="Sri Kala Bhairava Devasthanam">
+                <figure class="image-frame aspect-16x10">
+                  <img
+                    src="assets/images/kala-bhairava-deity.jpg"
+                    alt="Sri Kala Bhairava Swami Deity Photograph"
+                    loading="lazy"
+                    data-i18n-alt="images.bhairavaDeityAlt"
+                    onerror="this.closest('.image-frame').classList.add('is-placeholder')"
+                  />
+                  <div class="image-placeholder" aria-hidden="true">
+                    <span class="placeholder-title" data-i18n="images.bhairavaDeityLabel">Sri Kala Bhairava — Deity Portrait</span>
+                    <code class="placeholder-file">kala-bhairava-deity.jpg</code>
+                  </div>
+                </figure>
+              </a>
+              <div class="m-temple-body">
+                <p class="m-temple-te" lang="te">శ్రీ కాలభైరవ దేవస్థానం</p>
+                <h3 data-i18n="about.bhairavaTitle">Sri Kala Bhairava Devasthanam</h3>
+                <p data-i18n="mobile.exploreTemples.bhairavaIntro">
+                  Discover the presiding sanctum of Sri Kala Bhairava, religious significance, and sanctum guidelines.
+                </p>
+                <a href="pages/kala-bhairava.html" class="btn btn-outline m-view-btn" data-i18n="mobile.viewMore">View More &rarr;</a>
+              </div>
+            </article>
+
+            <article class="m-temple-card">
+              <a href="pages/kalika-matha.html" class="m-temple-media" aria-label="Sri Kalika Matha Temple">
+                <figure class="image-frame aspect-16x10">
+                  <img
+                    src="assets/images/kalika-matha-deity.jpg"
+                    alt="Sri Kalika Matha Deity Photograph"
+                    loading="lazy"
+                    data-i18n-alt="images.kalikaDeityAlt"
+                    onerror="this.closest('.image-frame').classList.add('is-placeholder')"
+                  />
+                  <div class="image-placeholder" aria-hidden="true">
+                    <span class="placeholder-title" data-i18n="images.kalikaDeityLabel">Sri Kalika Matha — Deity Portrait</span>
+                    <code class="placeholder-file">kalika-matha-deity.jpg</code>
+                  </div>
+                </figure>
+              </a>
+              <div class="m-temple-body">
+                <p class="m-temple-te" lang="te">శ్రీ కాళికా మాత ఆలయం</p>
+                <h3 data-i18n="about.kalikaTitle">Sri Kalika Matha Temple</h3>
+                <p data-i18n="mobile.exploreTemples.kalikaIntro">
+                  Explore the sacred Mother shrine of Sri Kalika Matha, Devi significance, and worship traditions.
+                </p>
+                <a href="pages/kalika-matha.html" class="btn btn-outline m-view-btn" data-i18n="mobile.viewMore">View More &rarr;</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Mobile: Explore Other Sections -->
+      <section class="m-section m-section-lavender" id="mobile-explore-sections" aria-labelledby="m-sections-heading">
+        <div class="container">
+          <header class="m-section-header">
+            <p class="m-kicker" data-i18n="mobile.exploreSections.kicker">Devotee Services</p>
+            <h2 class="m-section-title" id="m-sections-heading" data-i18n="mobile.exploreSections.title">Explore Other Sections</h2>
+          </header>
+
+          <div class="m-hub-grid">
+            <a href="pages/about.html" class="m-hub-card">
+              <figure class="image-frame aspect-4x3">
+                <img src="assets/images/temple-about.jpg" alt="Temple History and About" loading="lazy" onerror="this.closest('.image-frame').classList.add('is-placeholder')" />
+                <div class="image-placeholder" aria-hidden="true">
+                  <span class="placeholder-title" data-i18n="mobile.cards.history">Temple History</span>
+                </div>
+              </figure>
+              <span class="m-hub-card-label">
+                <span data-i18n="mobile.cards.history">Temple History</span>
+                <span class="m-card-arrow" aria-hidden="true">&rarr;</span>
+              </span>
+            </a>
+
+            <a href="pages/darshan.html" class="m-hub-card">
+              <figure class="image-frame aspect-4x3">
+                <img src="assets/images/temple-entrance.jpg" alt="Darshan Timings" loading="lazy" onerror="this.closest('.image-frame').classList.add('is-placeholder')" />
+                <div class="image-placeholder" aria-hidden="true">
+                  <span class="placeholder-title" data-i18n="nav.timings">Darshan Timings</span>
+                </div>
+              </figure>
+              <span class="m-hub-card-label">
+                <span data-i18n="nav.timings">Darshan Timings</span>
+                <span class="m-card-arrow" aria-hidden="true">&rarr;</span>
+              </span>
+            </a>
+
+            <a href="pages/poojas-sevas.html" class="m-hub-card">
+              <figure class="image-frame aspect-4x3">
+                <img src="assets/images/temple-pooja.jpg" alt="Poojas and Sevas" loading="lazy" onerror="this.closest('.image-frame').classList.add('is-placeholder')" />
+                <div class="image-placeholder" aria-hidden="true">
+                  <span class="placeholder-title" data-i18n="nav.poojas">Poojas &amp; Sevas</span>
+                </div>
+              </figure>
+              <span class="m-hub-card-label">
+                <span data-i18n="nav.poojas">Poojas &amp; Sevas</span>
+                <span class="m-card-arrow" aria-hidden="true">&rarr;</span>
+              </span>
+            </a>
+
+            <a href="pages/festivals.html" class="m-hub-card">
+              <figure class="image-frame aspect-4x3">
+                <img src="assets/images/temple-festival.jpg" alt="Festivals" loading="lazy" onerror="this.closest('.image-frame').classList.add('is-placeholder')" />
+                <div class="image-placeholder" aria-hidden="true">
+                  <span class="placeholder-title" data-i18n="nav.festivals">Festivals</span>
+                </div>
+              </figure>
+              <span class="m-hub-card-label">
+                <span data-i18n="nav.festivals">Festivals</span>
+                <span class="m-card-arrow" aria-hidden="true">&rarr;</span>
+              </span>
+            </a>
+
+            <a href="pages/gallery.html" class="m-hub-card">
+              <figure class="image-frame aspect-4x3">
+                <img src="assets/images/temple-gallery-01.jpg" alt="Photo Gallery" loading="lazy" onerror="this.closest('.image-frame').classList.add('is-placeholder')" />
+                <div class="image-placeholder" aria-hidden="true">
+                  <span class="placeholder-title" data-i18n="mobile.cards.gallery">Photo Gallery</span>
+                </div>
+              </figure>
+              <span class="m-hub-card-label">
+                <span data-i18n="mobile.cards.gallery">Photo Gallery</span>
+                <span class="m-card-arrow" aria-hidden="true">&rarr;</span>
+              </span>
+            </a>
+
+            <a href="pages/live-darshan.html" class="m-hub-card">
+              <figure class="image-frame aspect-4x3">
+                <img src="assets/images/temple-interior.jpg" alt="Live Darshan" loading="lazy" onerror="this.closest('.image-frame').classList.add('is-placeholder')" />
+                <div class="image-placeholder" aria-hidden="true">
+                  <span class="placeholder-title" data-i18n="nav.live">Live Darshan</span>
+                </div>
+              </figure>
+              <span class="m-hub-card-label">
+                <span data-i18n="nav.live">Live Darshan</span>
+                <span class="m-card-arrow" aria-hidden="true">&rarr;</span>
+              </span>
+            </a>
+
+            <a href="pages/donations.html" class="m-hub-card">
+              <figure class="image-frame aspect-4x3">
+                <img src="assets/images/temple-gallery-02.jpg" alt="Donations" loading="lazy" onerror="this.closest('.image-frame').classList.add('is-placeholder')" />
+                <div class="image-placeholder" aria-hidden="true">
+                  <span class="placeholder-title" data-i18n="nav.donations">Donations</span>
+                </div>
+              </figure>
+              <span class="m-hub-card-label">
+                <span data-i18n="nav.donations">Donations</span>
+                <span class="m-card-arrow" aria-hidden="true">&rarr;</span>
+              </span>
+            </a>
+
+            <a href="pages/contact.html" class="m-hub-card">
+              <figure class="image-frame aspect-4x3">
+                <img src="assets/images/temple-architecture.jpg" alt="Contact and Location" loading="lazy" onerror="this.closest('.image-frame').classList.add('is-placeholder')" />
+                <div class="image-placeholder" aria-hidden="true">
+                  <span class="placeholder-title" data-i18n="mobile.cards.contact">Contact &amp; Location</span>
+                </div>
+              </figure>
+              <span class="m-hub-card-label">
+                <span data-i18n="mobile.cards.contact">Contact &amp; Location</span>
+                <span class="m-card-arrow" aria-hidden="true">&rarr;</span>
+              </span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ==================== DESKTOP EXPERIENCE (>= 900px, PRESERVED) ==================== -->
+    <div class="desktop-experience">
 
     <!-- ==================== 1. HERO SECTION ==================== -->
     <section class="hero-section" id="home" aria-labelledby="hero-title">
@@ -1044,6 +1294,8 @@
       </div>
     </section>
 
+    </div><!-- /.desktop-experience -->
+
   </main>
 
   <!-- ==================== FOOTER ==================== -->
@@ -1131,6 +1383,39 @@
   <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top" hidden>
     <span aria-hidden="true">&uarr;</span>
   </button>
+
+  <!-- Mobile Bottom Navigation Bar (<= 899px) -->
+  <nav class="mobile-bottom-nav" aria-label="Quick mobile navigation">
+    <a href="index.html" class="bottom-nav-item active" aria-current="page">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true">
+        <path d="M4 10.5L12 4L20 10.5V19.5C20 20.1 19.6 20.5 19 20.5H5C4.4 20.5 4 20.1 4 19.5V10.5Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" />
+        <path d="M9.5 20.5V14.5H14.5V20.5" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" />
+      </svg>
+      <span data-i18n="nav.home">Home</span>
+    </a>
+    <a href="#mobile-explore-temples" class="bottom-nav-item">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true">
+        <path d="M12 3L14 7H10L12 3Z" stroke="currentColor" stroke-width="1.6" />
+        <path d="M6.5 11C6.5 8.5 17.5 8.5 17.5 11L19 15H5L6.5 11Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
+        <path d="M4 15H20V20.5H4V15Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
+      </svg>
+      <span data-i18n="nav.temples">Temples</span>
+    </a>
+    <a href="pages/darshan.html" class="bottom-nav-item">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true">
+        <circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.7" />
+        <path d="M12 7.5V12.5L15.2 14.3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+      </svg>
+      <span data-i18n="mobile.bottom.darshan">Darshan</span>
+    </a>
+    <a href="pages/contact.html" class="bottom-nav-item">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true">
+        <path d="M12 21C12 21 18 15.2 18 10.2C18 6.8 15.3 4 12 4C8.7 4 6 6.8 6 10.2C6 15.2 12 21 12 21Z" stroke="currentColor" stroke-width="1.7" />
+        <circle cx="12" cy="10" r="2.2" stroke="currentColor" stroke-width="1.7" />
+      </svg>
+      <span data-i18n="nav.contact">Contact</span>
+    </a>
+  </nav>
 
   <script src="script.js"></script>
 </body>
