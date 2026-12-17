@@ -17,9 +17,10 @@
     // Example: 'https://www.youtube.com/watch?v=YOUR_STREAM_ID'
     liveDarshanExternalUrl: '',
     // Example: 'https://maps.google.com/?q=...'
-    directionsUrl: 'https://maps.app.goo.gl/SZaeNopf6HBZxTSR7?g_st=aw',
+    directionsUrl: 'https://maps.app.goo.gl/tZcJAQSwSMxMpE9b8',
     // Example: 'https://www.google.com/maps/embed?pb=...'
-    googleMapsEmbedUrl: ''
+    googleMapsEmbedUrl:
+      'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4281.232103525128!2d78.5034360166918!3d15.080940147435763!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bb467b7fd713bb7%3A0xcdc87bb6b22f2fd9!2sKalabhairava%20Temple!5e0!3m2!1sen!2sin!4v1797515503302!5m2!1sen!2sin'
   };
 
   /* ==================== TRANSLATIONS (EN / TE) ==================== */
@@ -264,11 +265,11 @@
       'contact.kicker': 'Visit & Reach Us',
       'contact.title': 'Location & Contact',
       'contact.subtitle':
-        'Authentic temple address, map coordinates, and office contact numbers will be updated once supplied.',
+        'Chinna Kandukuru Village, Allagadda Mandal, Nandyal District, Andhra Pradesh – 518543. Office phone and enquiry hours will be updated once supplied.',
       'contact.detailsTitle': 'Temple Office & Address',
       'contact.addressLabel': 'Temple Address',
       'contact.addressValue':
-        '[Placeholder: Full official street address, town/city, district, state, and PIN code will be updated here.]',
+        'Chinna Kandukuru Village, Allagadda Mandal, Nandyal District, Andhra Pradesh – 518543, India',
       'contact.phoneLabel': 'Contact Number',
       'contact.phoneValue': '[Placeholder: Official temple office phone number will be updated.]',
       'contact.emailLabel': 'Email Address',
@@ -290,7 +291,7 @@
       'footer.quickLinks': 'Quick Links',
       'footer.devoteeLinks': 'Devotee Services',
       'footer.contactTitle': 'Temple Information',
-      'footer.addressPlaceholder': 'Address: To be updated',
+      'footer.addressPlaceholder': 'Chinna Kandukuru, Allagadda Mandal, Nandyal Dist., AP – 518543',
       'footer.phonePlaceholder': 'Phone: To be updated',
       'footer.locationLink': 'View Location & Map →',
       'footer.copyright': '© 2026 Sri Kala Bhairava Devasthanam. All rights reserved.',
@@ -314,7 +315,7 @@
       'mobile.boxes.festivals': 'Explore annual festivals and special pooja occasions.',
       'mobile.boxes.live': 'Access live darshan broadcast updates when available.',
       'mobile.boxes.donations': 'Official temple donation details will be updated here.',
-      'mobile.boxes.contact': 'Open the temple Google Maps location or view contact details.',
+      'mobile.boxes.contact': 'Chinna Kandukuru Village, Allagadda Mandal, Nandyal Dist., AP – 518543.',
       'mobile.cards.history': 'Temple History',
       'mobile.cards.gallery': 'Photo Gallery',
       'mobile.cards.contact': 'Contact & Location',
@@ -566,11 +567,11 @@
       'contact.kicker': 'సందర్శన & సంప్రదింపు',
       'contact.title': 'చిరునామా & సంప్రదింపు వివరాలు',
       'contact.subtitle':
-        'ఆలయ పూర్తి చిరునామా, మ్యాప్ వివరాలు మరియు కార్యాలయ ఫోన్ నంబర్లు అధికారికంగా అందిన తర్వాత నవీకరించబడతాయి.',
+        'చిన్న కందుకూరు గ్రామం, ఆళ్లగడ్డ మండలం, నంద్యాల జిల్లా, ఆంధ్రప్రదేశ్ – 518543. ఫోన్ మరియు కార్యాలయ సమయాలు త్వరలో నవీకరించబడతాయి.',
       'contact.detailsTitle': 'ఆలయ కార్యాలయం & చిరునామా',
       'contact.addressLabel': 'ఆలయ చిరునామా',
       'contact.addressValue':
-        '[సమాచారం త్వరలో నవీకరించబడుతుంది: పూర్తి చిరునామా, గ్రామం/పట్టణం, జిల్లా, రాష్ట్రం మరియు పిన్ కోడ్ ఇక్కడ చేర్చబడతాయి.]',
+        'చిన్న కందుకూరు గ్రామం, ఆళ్లగడ్డ మండలం, నంద్యాల జిల్లా, ఆంధ్రప్రదేశ్ – 518543',
       'contact.phoneLabel': 'ఫోన్ నంబర్',
       'contact.phoneValue': '[సమాచారం త్వరలో నవీకరించబడుతుంది: ఆలయ కార్యాలయ ఫోన్ నంబర్ ఇక్కడ చేర్చబడుతుంది.]',
       'contact.emailLabel': 'ఇమెయిల్ చిరునామా',
@@ -592,7 +593,7 @@
       'footer.quickLinks': 'త్వరిత లింకులు',
       'footer.devoteeLinks': 'భక్తుల సేవలు',
       'footer.contactTitle': 'ఆలయ సమాచారం',
-      'footer.addressPlaceholder': 'చిరునామా: త్వరలో నవీకరించబడుతుంది',
+      'footer.addressPlaceholder': 'చిన్న కందుకూరు, ఆళ్లగడ్డ మండలం, నంద్యాల జిల్లా – 518543',
       'footer.phonePlaceholder': 'ఫోన్: త్వరలో నవీకరించబడుతుంది',
       'footer.locationLink': 'స్థానం & మ్యాప్ చూడండి →',
       'footer.copyright': '© 2026 శ్రీ కాలభైరవ దేవస్థానం. సర్వ హక్కులు ప్రత్యేకించబడినవి.',
@@ -616,7 +617,7 @@
       'mobile.boxes.festivals': 'ఆలయ ఉత్సవాలు మరియు ప్రత్యేక పూజా దినాలు చూడండి.',
       'mobile.boxes.live': 'ప్రత్యక్ష దర్శనం ప్రసార వివరాలు అందుబాటులో ఉన్నప్పుడు చూడండి.',
       'mobile.boxes.donations': 'అధికారిక ఆలయ విరాళాల వివరాలు ఇక్కడ చూడండి.',
-      'mobile.boxes.contact': 'ఆలయ గూగుల్ మ్యాప్స్ స్థానం లేదా సంప్రదింపు వివరాలు చూడండి.',
+      'mobile.boxes.contact': 'చిన్న కందుకూరు గ్రామం, ఆళ్లగడ్డ మండలం, నంద్యాల జిల్లా – 518543.',
       'mobile.cards.history': 'ఆలయ చరిత్ర',
       'mobile.cards.gallery': 'చిత్రమాలిక',
       'mobile.cards.contact': 'సంప్రదింపు & స్థానం',
@@ -1005,12 +1006,12 @@
     }
 
     const mapContainer = document.getElementById('map-container');
-    if (TEMPLE_CONFIG.googleMapsEmbedUrl && mapContainer) {
+    if (TEMPLE_CONFIG.googleMapsEmbedUrl && mapContainer && !mapContainer.querySelector('iframe')) {
       const mapIframe = document.createElement('iframe');
       mapIframe.src = TEMPLE_CONFIG.googleMapsEmbedUrl;
       mapIframe.title = 'Sri Kala Bhairava Devasthanam Location Map';
       mapIframe.loading = 'lazy';
-      mapIframe.referrerPolicy = 'no-referrer-when-downgrade';
+      mapIframe.referrerPolicy = 'strict-origin-when-cross-origin';
       mapContainer.replaceChildren(mapIframe);
     }
 
