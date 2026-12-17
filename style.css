@@ -2053,6 +2053,11 @@ ul, ol {
   box-shadow: var(--shadow-soft);
 }
 
+.m-hero-main-img img,
+.m-temple-media img {
+  object-position: center 22%;
+}
+
 .m-hero-inset {
   position: absolute;
   right: 0.65rem;
