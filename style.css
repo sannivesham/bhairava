@@ -1640,6 +1640,49 @@ ul, ol {
   font-style: italic;
 }
 
+.kv-list dd.kv-official {
+  color: var(--purple-dark);
+  font-style: normal;
+  font-weight: 700;
+  text-align: right;
+  word-break: break-word;
+}
+
+@media (max-width: 599px) {
+  .kv-list dd.kv-official {
+    text-align: left;
+    width: 100%;
+  }
+}
+
+.kv-list dd.kv-mono {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  letter-spacing: 0.04em;
+}
+
+.donation-qr-wrap {
+  max-width: 310px;
+  margin: 0.45rem auto 0.65rem;
+  padding: 0.6rem;
+  background: #FFFFFF;
+  border: 1.5px solid var(--border-gold);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+}
+
+.donation-qr-wrap img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  border-radius: 6px;
+}
+
+.donation-qr-caption {
+  text-align: center;
+  font-size: 0.86rem;
+  color: var(--text-muted);
+}
+
 .donation-note {
   font-size: 0.88rem;
   color: var(--text-charcoal);

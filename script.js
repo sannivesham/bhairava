@@ -230,22 +230,30 @@
       'donations.kicker': 'Sacred Contributions',
       'donations.title': 'Donations & Seva Information',
       'donations.subtitle':
-        'Official banking and UPI particulars will be published solely after verification by the temple trust. Please verify all details directly with the temple office before making any offering.',
+        'Donors wishing to contribute toward temple development may submit their offerings via the official temple bank account or QR code below.',
       'donations.offeringTitle': 'Temple Donations',
       'donations.offeringDesc':
-        'Devotees wishing to contribute toward temple maintenance, nitya pooja, or annadanam may use the official channels below once published.',
+        'Official account details for M/S Sri Somula Kala Bhairava Swamy Development Committee.',
       'donations.bankHeading': 'Official Bank Details',
       'donations.fields.accountName': 'Account Name',
       'donations.fields.bankName': 'Bank & Branch',
       'donations.fields.accountNo': 'Account Number',
       'donations.fields.ifsc': 'IFSC Code',
+      'donations.values.accountName': 'M/S SRI SOMULA KALA BHAIRAVA SWAMY DEVELOPMENT COMMITTEE',
+      'donations.values.bankName': 'UNION BANK, ALLAGADDA',
+      'donations.values.accountNo': '002010100357260',
+      'donations.values.ifsc': 'UBIN0800201',
       'donations.pending': 'To be updated once officially provided',
-      'donations.upiHeading': 'Official UPI Details',
+      'donations.upiHeading': 'Official Donation QR Code',
+      'donations.qrAlt':
+        'Official Temple Donation Bank Account and QR Code — M/S Sri Somula Kala Bhairava Swamy Development Committee',
+      'donations.upiCaption':
+        'Scan the official Sri Kala Bhairava Swamy QR code above using any UPI app.',
       'donations.upiPending':
         'Official UPI ID and verified QR code will be displayed here once provided by the temple administration.',
       'donations.instructionsTitle': 'Donation Instructions:',
       'donations.instructionsText':
-        'For receipts, hundi or seva contributions, and donation enquiries, please contact the temple office directly via the Contact section below.',
+        'Please verify the account name “M/S SRI SOMULA KALA BHAIRAVA SWAMY DEVELOPMENT COMMITTEE” before confirming your transfer.',
       'donations.sevaInfoTitle': 'Seva Information',
       'donations.sevaInfoDesc':
         'A dedicated guide for devotees wishing to participate in daily or special sevas at Sri Kala Bhairava Devasthanam and Sri Kalika Matha Temple.',
@@ -315,7 +323,7 @@
       'mobile.boxes.poojas': 'View daily poojas, abhishekam, and archana details.',
       'mobile.boxes.festivals': 'Explore annual festivals and special pooja occasions.',
       'mobile.boxes.live': 'Access live darshan broadcast updates when available.',
-      'mobile.boxes.donations': 'Official temple donation details will be updated here.',
+      'mobile.boxes.donations': 'Official Temple Development Committee Bank & QR details available.',
       'mobile.boxes.contact': 'Patha Kandukuru Village, Allagadda Mandal, Nandyal Dist., AP – 518543.',
       'mobile.cards.history': 'Temple History',
       'mobile.cards.gallery': 'Photo Gallery',
@@ -560,22 +568,30 @@
       'donations.kicker': 'పవిత్ర సమర్పణలు',
       'donations.title': 'విరాళాలు & సేవా సమాచారం',
       'donations.subtitle':
-        'ఆలయ ట్రస్ట్ ధృవీకరించిన తర్వాతే అధికారిక బ్యాంకు మరియు యూపీఐ వివరాలు ప్రచురించబడతాయి. విరాళాలు సమర్పించే ముందు ఆలయ కార్యాలయంలో నిర్ధారించుకోండి.',
+        'దేవస్థాన అభివృద్ధి కొరకు దాతలు తమ విరాళాలు ఈ అధికారిక బ్యాంక్ అకౌంట్ లేదా QR కోడ్ ద్వారా సమర్పించగలరు.',
       'donations.offeringTitle': 'ఆలయ విరాళాలు',
       'donations.offeringDesc':
-        'ఆలయ నిర్వహణ, నిత్య పూజలు లేదా అన్నదాన సేవలకు విరాళాలు సమర్పించదలచిన భక్తులు అధికారిక వివరాలు ప్రచురించబడిన తర్వాత వినియోగించుకోవచ్చు.',
+        'M/S శ్రీ సోముల కాలభైరవ స్వామి డెవలప్‌మెంట్ కమిటీ అధికారిక బ్యాంకు వివరాలు.',
       'donations.bankHeading': 'అధికారిక బ్యాంకు వివరాలు',
       'donations.fields.accountName': 'ఖాతా పేరు',
       'donations.fields.bankName': 'బ్యాంకు & శాఖ',
       'donations.fields.accountNo': 'ఖాతా సంఖ్య',
       'donations.fields.ifsc': 'IFSC కోడ్',
+      'donations.values.accountName': 'M/S SRI SOMULA KALA BHAIRAVA SWAMY DEVELOPMENT COMMITTEE',
+      'donations.values.bankName': 'UNION BANK, ALLAGADDA',
+      'donations.values.accountNo': '002010100357260',
+      'donations.values.ifsc': 'UBIN0800201',
       'donations.pending': 'అధికారికంగా అందిన తర్వాత నవీకరించబడుతుంది',
-      'donations.upiHeading': 'అధికారిక UPI వివరాలు',
+      'donations.upiHeading': 'అధికారిక విరాళం QR కోడ్',
+      'donations.qrAlt':
+        'అధికారిక ఆలయ విరాళం బ్యాంకు ఖాతా మరియు QR కోడ్ — M/S శ్రీ సోముల కాలభైరవ స్వామి డెవలప్‌మెంట్ కమిటీ',
+      'donations.upiCaption':
+        'ఏదైనా UPI యాప్‌తో పైనున్న శ్రీ కాలభైరవ స్వామి అధికారిక QR కోడ్‌ను స్కాన్ చేయండి.',
       'donations.upiPending':
         'ఆలయ పాలకమండలి అందించిన తర్వాత అధికారిక UPI ID మరియు QR కోడ్ ఇక్కడ ప్రదర్శించబడతాయి.',
       'donations.instructionsTitle': 'విరాళ సూచనలు:',
       'donations.instructionsText':
-        'రసీదులు, హుండీ లేదా సేవా విరాళాలు మరియు విచారణల కోసం దిగువ సంప్రదింపు విభాగం ద్వారా ఆలయ కార్యాలయాన్ని సంప్రదించండి.',
+        'విరాళం పంపే ముందు ఖాతా పేరు “M/S SRI SOMULA KALA BHAIRAVA SWAMY DEVELOPMENT COMMITTEE” సరిగ్గా ఉందో నిర్ధారించుకోండి.',
       'donations.sevaInfoTitle': 'సేవా సమాచారం',
       'donations.sevaInfoDesc':
         'శ్రీ కాలభైరవ దేవస్థానం మరియు శ్రీ కాళికా మాత ఆలయంలో నిత్య లేదా ప్రత్యేక సేవలలో పాల్గొనే భక్తుల కోసం మార్గదర్శి.',
@@ -645,7 +661,7 @@
       'mobile.boxes.poojas': 'నిత్య పూజలు, అభిషేకం మరియు అర్చన వివరాలు చూడండి.',
       'mobile.boxes.festivals': 'ఆలయ ఉత్సవాలు మరియు ప్రత్యేక పూజా దినాలు చూడండి.',
       'mobile.boxes.live': 'ప్రత్యక్ష దర్శనం ప్రసార వివరాలు అందుబాటులో ఉన్నప్పుడు చూడండి.',
-      'mobile.boxes.donations': 'అధికారిక ఆలయ విరాళాల వివరాలు ఇక్కడ చూడండి.',
+      'mobile.boxes.donations': 'అధికారిక ఆలయ డెవలప్‌మెంట్ కమిటీ బ్యాంకు & QR వివరాలు ఇక్కడ చూడండి.',
       'mobile.boxes.contact': 'పాత కందుకూరు గ్రామం, ఆళ్లగడ్డ మండలం, నంద్యాల జిల్లా – 518543.',
       'mobile.cards.history': 'ఆలయ చరిత్ర',
       'mobile.cards.gallery': 'చిత్రమాలిక',
