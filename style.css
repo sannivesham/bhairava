@@ -2053,9 +2053,12 @@ ul, ol {
   box-shadow: var(--shadow-soft);
 }
 
-.m-hero-main-img img,
+.m-hero-main-img img {
+  object-position: center 20%;
+}
+
 .m-temple-media img {
-  object-position: center 22%;
+  object-position: center;
 }
 
 .m-hero-inset {
