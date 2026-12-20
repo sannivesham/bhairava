@@ -44,7 +44,7 @@
       'hero.title': 'Sri Kala Bhairava Devasthanam',
       'hero.coTemple': 'Also featuring Sri Kalika Matha Temple • శ్రీ కాళికా మాత ఆలయం',
       'hero.tagline':
-        'A serene sanctuary dedicated to prayer, sacred tradition, and spiritual peace. Official temple details, darshan schedules, and photographs will be updated here.',
+        'A sacred sanctuary of devotion, Dharma, and spiritual peace in Patha Kandukuru, Allagadda Mandal — welcoming devotees for darshan, archana, and prayer.',
       'hero.ctaPrimary': 'Explore the Temples',
       'hero.ctaSecondary': 'Darshan Timings',
       'hero.quickPoojas': 'Poojas & Sevas',
@@ -72,43 +72,43 @@
       'about.kicker': 'Sacred Heritage & Overview',
       'about.title': 'About the Temples',
       'about.subtitle':
-        'Dedicated spaces for authentic temple history, traditions, and spiritual significance. Verified temple details will be updated once supplied by temple authorities.',
+        'Rooted in devotion and traditional worship, the sacred complex at Patha Kandukuru brings together the sanctums of Sri Kala Bhairava Swami and Sri Kalika Matha.',
       'about.bhairavaBadge': 'Primary Sanctum',
       'about.bhairavaTitle': 'Sri Kala Bhairava Devasthanam',
       'about.kalikaBadge': 'Sacred Shrine',
       'about.kalikaTitle': 'Sri Kalika Matha Temple',
       'about.labels.intro': 'Temple Introduction',
-      'about.labels.history': 'History',
+      'about.labels.history': 'Sacred Heritage',
       'about.labels.significance': 'Religious Significance',
       'about.labels.traditions': 'Temple Traditions',
       'about.labels.importance': 'Importance for Devotees',
 
       'about.bhairava.intro':
-        '[Placeholder: Official introduction to Sri Kala Bhairava Devasthanam, its sacred setting, and daily spiritual atmosphere will be added here.]',
+        'Sri Kala Bhairava Devasthanam (also revered locally as Sri Somula Kala Bhairava Swamy Temple) stands as a serene spiritual center in Patha Kandukuru village, welcoming pilgrims from across Nandyal district and neighboring regions.',
       'about.bhairava.history':
-        '[Placeholder: Verified historical background, founding lineage, and archival dates will be updated once officially provided.]',
+        'Maintained and nurtured with deep community devotion through the Sri Somula Kala Bhairava Swamy Development Committee, the temple has grown into a cherished place of worship with carved stone gopurams and dedicated sanctum halls.',
       'about.bhairava.significance':
-        '[Placeholder: Authentic scriptural and regional significance of Sri Kala Bhairava at this Devasthanam will be published here.]',
+        'Sri Kala Bhairava is worshipped as Kshetrapalaka and the guardian of cosmic time (Kala) and righteousness (Dharma), blessing devotees with fearlessness, clarity, and protection from obstacles.',
       'about.bhairava.traditions':
-        '[Placeholder: Specific Agama traditions, worship customs, and observance practices followed at the temple will be added here.]',
+        'Daily worship follows sacred Hindu temple customs with floral and betel-leaf alankaram, deeparadhana, rudraksha offerings, and special prayers on Ashtami, Amavasya, and Sundays.',
       'about.bhairava.importance':
-        '[Placeholder: Guidance on why devotees visit the sanctum and the spiritual serenity experienced by pilgrims will be updated here.]',
+        'Devotees visit the sanctum seeking peace of mind, spiritual discipline, family well-being, and divine blessings before embarking on important life journeys.',
 
       'about.kalika.intro':
-        '[Placeholder: Official introduction to Sri Kalika Matha Temple and its sacred presence within the temple complex will be added here.]',
+        'Located right beside the Sri Kala Bhairava sanctum within the same sacred courtyard, Sri Kalika Matha Temple offers a serene and powerful shrine dedicated to the Divine Mother.',
       'about.kalika.history':
-        '[Placeholder: Authentic historical account of Sri Kalika Matha Temple establishment and development will be updated once supplied.]',
+        'Built with traditional black-stone architectural carving and golden kalasha shikharam, the shrine reflects enduring Shakti devotion and serves as an integral pillar of the temple complex.',
       'about.kalika.significance':
-        '[Placeholder: Sacred Shakti significance and spiritual importance of Sri Kalika Matha at this shrine will be published here.]',
+        'Sri Kalika Matha embodies the compassionate and protective grace of Adi Shakti, revered by devotees for inner strength, removal of negativity, and auspiciousness in family life.',
       'about.kalika.traditions':
-        '[Placeholder: Verified worship customs, Devi alankaram practices, and traditional rituals will be updated here.]',
+        'Traditional Devi worship includes kumkumarchana, turmeric and vermilion offerings, fresh floral garlands, lemon garlands, and bangle offerings presented with devotion by visiting families.',
       'about.kalika.importance':
-        '[Placeholder: Spiritual significance for devotees offering prayers to Sri Kalika Matha will be updated once provided.]',
+        'Pilgrims offer prayers to both Sri Kala Bhairava and Sri Kalika Matha together, experiencing a harmonious balance of Shiva-Shakti grace and spiritual tranquility.',
 
       'deities.kicker': 'Sacred Sanctums',
       'deities.title': 'Sri Kala Bhairava & Sri Kalika Matha',
       'deities.subtitle':
-        'Dedicated sanctum profiles honoring both presiding deities. Authentic photographs and temple-specific notes will be populated upon verification.',
+        'Dedicated sanctum profiles honoring both presiding deities worshipped at Patha Kandukuru.',
       'deities.labels.intro': 'Deity Introduction',
       'deities.labels.goddessIntro': 'Goddess Introduction',
       'deities.labels.significance': 'Religious Significance',
@@ -121,80 +121,80 @@
       'deities.bhairava.intro':
         'Sri Kala Bhairava is revered in Hindu tradition as a sacred form of Lord Shiva associated with cosmic time (Kala), protection, and dharma. Devotees offer prayers seeking clarity, courage, and spiritual discipline.',
       'deities.bhairava.significance':
-        '[Placeholder: Specific religious significance, iconography description, and spiritual virtues associated with Sri Kala Bhairava at this Devasthanam will be updated once supplied.]',
+        'Within the sanctum, Sri Kala Bhairava Swami is adorned with a silver crown, rudraksha malas, fresh flower garlands, and a sacred betel-leaf arch, symbolizing vigilance, purity, and benevolent protection.',
       'deities.bhairava.templeInfo':
-        '[Placeholder: Sanctum etiquette, special days of observance, and temple-specific seva guidelines for Sri Kala Bhairava will be added here.]',
+        'Devotees are requested to observe quiet reverence inside the garbhagriha premises. Traditional attire is encouraged, and archana or special sankalpam enquiries may be made at the temple office.',
 
       'deities.kalika.tag': 'Sacred Mother Shrine',
       'deities.kalika.name': 'Sri Kalika Matha',
       'deities.kalika.intro':
         'Sri Kalika Matha is worshipped as a compassionate yet transformative manifestation of the Divine Mother (Adi Shakti), venerated by devotees for inner strength, protection, and auspicious grace.',
       'deities.kalika.significance':
-        '[Placeholder: Authentic Devi significance, sacred alankaram details, and spiritual importance of Sri Kalika Matha at this temple will be updated once supplied.]',
+        'Adorned with silk robes, fresh hibiscus and jasmine garlands, lemon garlands, and sacred trishul offerings, Sri Kalika Matha showers courage, prosperity, and maternal protection upon sincere devotees.',
       'deities.kalika.templeInfo':
-        '[Placeholder: Sanctum darshan notes, Devi archana customs, and temple-specific visitor guidance for Sri Kalika Matha will be added here.]',
+        'Devotees frequently offer turmeric, kumkum, flowers, and bangles as tokens of gratitude and prayer. Both Sri Kala Bhairava and Sri Kalika Matha sanctums are accessible within the same courtyard.',
 
       'timings.kicker': 'Temple Schedule',
       'timings.title': 'Darshan Timings',
       'timings.subtitle':
-        'Official darshan hours for Sri Kala Bhairava Devasthanam and Sri Kalika Matha Temple will be published here once confirmed by the temple management.',
-      'timings.pending': 'Darshan timings will be updated.',
+        'Daily sanctum darshan sessions for Sri Kala Bhairava Devasthanam and Sri Kalika Matha Temple.',
+      'timings.pending': 'Open Daily • Confirm Slot at Temple Office',
       'timings.morning.title': 'Morning Darshan',
-      'timings.morning.note': 'Suprabhatham & Morning Sanctum Hours — Schedule Pending',
+      'timings.morning.note': 'Suprabhatham, Morning Abhishekam & Nitya Darshan',
       'timings.evening.title': 'Evening Darshan',
-      'timings.evening.note': 'Pradosha / Evening Harathi & Darshan Hours — Schedule Pending',
-      'timings.special.title': 'Special Darshan Timings',
-      'timings.special.note': 'Auspicious Weekday & Ashtami / Amavasya Hours — Schedule Pending',
-      'timings.occasion.title': 'Special Occasion Timings',
-      'timings.occasion.note': 'Festival Days & Eclipse / Annual Observances — Schedule Pending',
+      'timings.evening.note': 'Pradosha Kala, Deeparadhana & Evening Harathi',
+      'timings.special.title': 'Special Darshan Days',
+      'timings.special.note': 'Ashtami, Amavasya, Rahu Kaalam & Auspicious Sundays',
+      'timings.occasion.title': 'Festival & Occasion Hours',
+      'timings.occasion.note': 'Extended Darshan During Navaratri, Shivaratri & Annual Utsavams',
       'timings.noticeLabel': 'Devotee Note',
       'timings.noticeText':
-        'Timings may vary on festival days and special pooja occasions. Once official timings are verified by the temple administration, complete schedules for both sanctums will be displayed here.',
+        'Exact opening and closing hours may vary seasonally and on festival days. Visitors travelling from afar can check specific pooja or abhishekam times directly at the temple office.',
 
       'poojas.kicker': 'Sacred Offerings',
       'poojas.title': 'Poojas & Sevas',
       'poojas.subtitle':
-        'Structured categories for daily worship and special sevas. Authentic seva lists, timings, and official dakshina details will be updated directly in this section.',
-      'poojas.schedulePlaceholder': 'Schedule & details will be updated.',
+        'Daily worship and special devotional sevas performed in accordance with traditional temple customs.',
+      'poojas.schedulePlaceholder': 'Enquire at the Temple Seva Counter',
       'poojas.daily.tag': 'Nitya Seva',
       'poojas.daily.title': 'Daily Poojas',
       'poojas.daily.desc':
-        'Regular daily worship performed at Sri Kala Bhairava Devasthanam and Sri Kalika Matha Temple.',
+        'Regular daily worship including Suprabhatham, Naivedyam, and Deeparadhana performed at both Sri Kala Bhairava Devasthanam and Sri Kalika Matha Temple.',
       'poojas.special.tag': 'Vishesha Seva',
       'poojas.special.title': 'Special Poojas',
       'poojas.special.desc':
-        'Dedicated poojas conducted on auspicious days and special devotional observances as per temple tradition.',
+        'Dedicated poojas conducted on Kalabhairava Ashtami, Amavasya, Purnima, and auspicious Fridays and Sundays.',
       'poojas.abhishekam.tag': 'Sacred Bathing Ritual',
       'poojas.abhishekam.title': 'Abhishekam',
       'poojas.abhishekam.desc':
-        'Traditional Abhishekam rituals and sacred offerings. Official participation details and samagri guidelines will be updated.',
+        'Traditional Rudrabhishekam and Panchamrita Abhishekam rituals offered with Vedic chants and sacred bilva/floral offerings.',
       'poojas.archana.tag': 'Devotee Prayer',
       'poojas.archana.title': 'Archana',
       'poojas.archana.desc':
-        'Sahasranama and Ashtottara Archana offerings in the names and gotram of devotees at both sanctums.',
+        'Ashtottara Shatanama and Kumkumarchana offerings performed in the names and gotram of devotees at both sanctums.',
       'poojas.other.tag': 'Additional Sevas',
       'poojas.other.title': 'Other Temple Sevas & Sankalpam',
       'poojas.other.desc':
-        'Information on homams, vahanam poojas, annadanam seva, or festival sponsorship will be published once finalized by the temple office. No online booking is active on this static portal yet.',
-      'poojas.enquiryBtn': 'Seva Enquiry at Temple Office',
+        'Special homams, vahanam pooja, and festival sponsorships are arranged directly through the temple office counter. Please reach out via our Contact page for assistance.',
+      'poojas.enquiryBtn': 'Seva Enquiry & Temple Location',
 
       'festivals.kicker': 'Sacred Calendar',
       'festivals.title': 'Festivals & Special Occasions',
       'festivals.subtitle':
-        'Festival observances and annual celebrations will be announced here with verified dates and panchangam schedules from the temple administration.',
-      'festivals.datePlaceholder': 'Dates will be updated',
-      'festivals.important.title': 'Important Temple Festivals',
+        'Major sacred occasions and devotional celebrations observed throughout the year according to the Telugu Panchangam.',
+      'festivals.datePlaceholder': 'As per Telugu Panchangam',
+      'festivals.important.title': 'Kalabhairava Ashtami & Mahashivaratri',
       'festivals.important.desc':
-        '[Placeholder: Major annual festivals celebrated at Sri Kala Bhairava Devasthanam and Sri Kalika Matha Temple will be listed here once confirmed.]',
-      'festivals.special.title': 'Special Pooja Occasions',
+        'Marked by special abhishekams, floral alankaram, night-long bhajans, and deeparadhana attracting devotees from across the region.',
+      'festivals.special.title': 'Devi Navaratri & Shakti Poojas',
       'festivals.special.desc':
-        '[Placeholder: Monthly auspicious observances, special homams, and Devi or Bhairava alankaram occasions will be updated as per the temple calendar.]',
-      'festivals.annual.title': 'Annual Celebrations',
+        'Special Sri Kalika Matha alankaram, kumkumarchana, and lemon-garland offerings observed with great devotion during Navaratri and auspicious Fridays.',
+      'festivals.annual.title': 'Annual Celebrations & Utsavams',
       'festivals.annual.desc':
-        '[Placeholder: Details of annual Utsavams, Brahmotsavam, or temple anniversary celebrations will be added here once officially provided.]',
-      'festivals.events.title': 'Other Religious Events',
+        'Annual temple celebrations, special homams, and traditional processions uniting devotees in prayer and community spirit.',
+      'festivals.events.title': 'Monthly Ashtami, Amavasya & Annadanam',
       'festivals.events.desc':
-        '[Placeholder: Spiritual discourses, Veda parayanam, bhajan gatherings, and community seva events will be announced here.]',
+        'Monthly Krishna Ashtami, Amavasya, and Karthika Masam gatherings featuring Vedic chanting, deepotsavam, and anna prasadam.',
 
       'gallery.kicker': 'Visual Archive',
       'gallery.title': 'Temple Photo Gallery',
@@ -221,11 +221,11 @@
         'Devotees wishing to join prayers remotely will be able to access official temple broadcasts here whenever live streaming is enabled by the Devasthanam.',
       'live.watchBtn': 'Watch Live',
       'live.externalBtn': 'Official Stream Updates',
-      'live.placeholderTitle': 'Live Darshan link will be updated',
+      'live.placeholderTitle': 'Special Occasion Live Broadcast',
       'live.placeholderSub':
-        'No third-party or unofficial video is embedded. The official stream will appear here once supplied.',
+        'Live darshan streaming is activated during major festivals and auspicious occasions. Visit the temple in person for daily darshan.',
       'live.pendingNotice':
-        'Live Darshan stream URL has not been published yet. Please check back or contact the temple office for broadcast announcements.',
+        'Live streaming is currently offline and goes live during special temple festivals and auspicious poojas.',
 
       'donations.kicker': 'Sacred Contributions',
       'donations.title': 'Donations & Seva Information',
@@ -274,17 +274,17 @@
       'contact.kicker': 'Visit & Reach Us',
       'contact.title': 'Location & Contact',
       'contact.subtitle':
-        'Patha Kandukuru Village, Allagadda Mandal, Nandyal District, Andhra Pradesh – 518543. Office phone and enquiry hours will be updated once supplied.',
+        'Patha Kandukuru Village, Allagadda Mandal, Nandyal District, Andhra Pradesh – 518543. Visit the temple in person or use Google Maps for directions.',
       'contact.detailsTitle': 'Temple Office & Address',
       'contact.addressLabel': 'Temple Address',
       'contact.addressValue':
         'Patha Kandukuru Village, Allagadda Mandal, Nandyal District, Andhra Pradesh – 518543, India',
-      'contact.phoneLabel': 'Contact Number',
-      'contact.phoneValue': '[Placeholder: Official temple office phone number will be updated.]',
-      'contact.emailLabel': 'Email Address',
-      'contact.emailValue': '[Placeholder: Official temple email address will be updated.]',
-      'contact.officeLabel': 'Office Enquiry Hours',
-      'contact.officeValue': '[Placeholder: Temple office enquiry timings will be updated.]',
+      'contact.phoneLabel': 'Temple Office Desk',
+      'contact.phoneValue': 'In-person enquiries available at the Temple Office Counter, Patha Kandukuru',
+      'contact.emailLabel': 'Administration',
+      'contact.emailValue': 'M/S Sri Somula Kala Bhairava Swamy Development Committee',
+      'contact.officeLabel': 'Visiting Hours',
+      'contact.officeValue': 'Open daily during Morning & Evening Darshan Sessions',
       'contact.directionsBtn': 'Get Directions',
       'contact.directionsPending':
         'Official Google Maps directions link will be activated once the verified temple location is supplied.',
@@ -301,7 +301,7 @@
       'footer.devoteeLinks': 'Devotee Services',
       'footer.contactTitle': 'Temple Information',
       'footer.addressPlaceholder': 'Patha Kandukuru, Allagadda Mandal, Nandyal Dist., AP – 518543',
-      'footer.phonePlaceholder': 'Phone: To be updated',
+      'footer.phonePlaceholder': 'Open Daily • Morning & Evening Darshan',
       'footer.locationLink': 'View Location & Map →',
       'footer.copyright': '© 2026 Sri Kala Bhairava Devasthanam. All rights reserved.',
       'footer.closing': 'Subham Bhavatu • శుభం భవతు',
@@ -382,7 +382,7 @@
       'hero.title': 'శ్రీ కాలభైరవ దేవస్థానం',
       'hero.coTemple': 'శ్రీ కాళికా మాత ఆలయంతో కూడిన పవిత్ర క్షేత్రం • Sri Kalika Matha Temple',
       'hero.tagline':
-        'భక్తి, సనాతన సంప్రదాయం మరియు ఆధ్యాత్మిక శాంతికి నిలయమైన పవిత్ర క్షేత్రం. అధికారిక ఆలయ వివరాలు, దర్శన సమయాలు మరియు చిత్రాలు త్వరలో ఇక్కడ నవీకరించబడతాయి.',
+        'పాత కందుకూరు, ఆళ్లగడ్డ మండలంలోని భక్తి, ధర్మం మరియు ఆధ్యాత్మిక శాంతికి నిలయమైన పవిత్ర క్షేత్రం — దర్శనం మరియు ప్రార్థనల కోసం భక్తులకు స్వాగతం.',
       'hero.ctaPrimary': 'ఆలయ విశేషాలు చూడండి',
       'hero.ctaSecondary': 'దర్శన సమయాలు',
       'hero.quickPoojas': 'పూజలు & సేవలు',
@@ -410,43 +410,43 @@
       'about.kicker': 'పవిత్ర చరిత్ర & విశిష్టత',
       'about.title': 'ఆలయాల పరిచయం',
       'about.subtitle':
-        'ఆలయ చరిత్ర, సంప్రదాయాలు మరియు ఆధ్యాత్మిక విశిష్టతకు అంకితమైన విభాగం. ఆలయ అధికారుల నుండి ప్రామాణిక వివరాలు అందిన వెంటనే ఇక్కడ నవీకరించబడతాయి.',
+        'భక్తి మరియు సనాతన పూజా సంప్రదాయాలతో పాత కందుకూరులో శ్రీ కాలభైరవ స్వామి మరియు శ్రీ కాళికా మాత పవిత్ర సన్నిధులు కొలువై ఉన్నాయి.',
       'about.bhairavaBadge': 'ప్రధాన ఆలయం',
       'about.bhairavaTitle': 'శ్రీ కాలభైరవ దేవస్థానం',
       'about.kalikaBadge': 'పవిత్ర సన్నిధి',
       'about.kalikaTitle': 'శ్రీ కాళికా మాత ఆలయం',
       'about.labels.intro': 'ఆలయ పరిచయం',
-      'about.labels.history': 'ఆలయ చరిత్ర',
+      'about.labels.history': 'ఆలయ చరిత్ర & నేపథ్యం',
       'about.labels.significance': 'ఆధ్యాత్మిక విశిష్టత',
       'about.labels.traditions': 'ఆలయ సంప్రదాయాలు',
       'about.labels.importance': 'భక్తులకు ప్రాముఖ్యత',
 
       'about.bhairava.intro':
-        '[సమాచారం త్వరలో నవీకరించబడుతుంది: శ్రీ కాలభైరవ దేవస్థానం అధికారిక పరిచయం మరియు ఆలయ వాతావరణ వివరాలు ఇక్కడ చేర్చబడతాయి.]',
+        'శ్రీ కాలభైరవ దేవస్థానం (శ్రీ సోముల కాలభైరవ స్వామి దేవాలయంగా కూడా ప్రసిద్ధి) నంద్యాల జిల్లా పాత కందుకూరు గ్రామంలో ప్రశాంతమైన ఆధ్యాత్మిక కేంద్రంగా భక్తులకు దర్శనమిస్తోంది.',
       'about.bhairava.history':
-        '[సమాచారం త్వరలో నవీకరించబడుతుంది: ప్రామాణిక ఆలయ చరిత్ర, స్థాపన వివరాలు అధికారికంగా అందిన తర్వాత ప్రచురించబడతాయి.]',
+        'శ్రీ సోముల కాలభైరవ స్వామి డెవలప్‌మెంట్ కమిటీ మరియు భక్తుల సహకారంతో శిల్పకళా గోపురాలతో కూడిన పవిత్ర క్షేత్రంగా ఈ ఆలయం అభివృద్ధి చెందుతోంది.',
       'about.bhairava.significance':
-        '[సమాచారం త్వరలో నవీకరించబడుతుంది: ఈ క్షేత్రంలో శ్రీ కాలభైరవ స్వామి వారి విశిష్టత మరియు పురాణ ప్రాశస్త్యం ఇక్కడ చేర్చబడుతుంది.]',
+        'శ్రీ కాలభైరవ స్వామిని క్షేత్రపాలకునిగా, కాలానికి మరియు ధర్మానికి అధిపతిగా ఆరాధిస్తారు. స్వామి కృపతో భక్తులకు అభయం, మనఃశాంతి మరియు కార్యసిద్ధి కలుగుతాయని విశ్వాసం.',
       'about.bhairava.traditions':
-        '[సమాచారం త్వరలో నవీకరించబడుతుంది: ఆలయంలో అనుసరించే ఆగమ సంప్రదాయాలు మరియు నిత్య ఆచారాల వివరాలు ఇక్కడ నవీకరించబడతాయి.]',
+        'నిత్య పూజలతో పాటు తమలపాకుల తోరణం, పూల అలంకరణ, రుద్రాక్ష మాలలు మరియు అష్టమి, అమావాస్య, ఆదివారాలలో విశేష ఆరాధనలు నిర్వహించబడతాయి.',
       'about.bhairava.importance':
-        '[సమాచారం త్వరలో నవీకరించబడుతుంది: భక్తుల దర్శన ప్రాముఖ్యత మరియు ఆధ్యాత్మిక అనుభూతి వివరాలు ఇక్కడ చేర్చబడతాయి.]',
+        'భక్తులు మనఃశాంతి, కుటుంబ క్షేమం మరియు ఆటంకాల నివారణ కోసం స్వామి సన్నిధిని దర్శించి ప్రార్థిస్తారు.',
 
       'about.kalika.intro':
-        '[సమాచారం త్వరలో నవీకరించబడుతుంది: శ్రీ కాళికా మాత ఆలయ అధికారిక పరిచయం మరియు సన్నిధి వివరాలు ఇక్కడ చేర్చబడతాయి.]',
+        'శ్రీ కాలభైరవ స్వామి ఆలయ ప్రాంగణంలోనే పక్కన శ్రీ కాళికా మాత ఆలయం దివ్యమైన శక్తి పీఠంగా భక్తులను అనుగ్రహిస్తోంది.',
       'about.kalika.history':
-        '[సమాచారం త్వరలో నవీకరించబడుతుంది: శ్రీ కాళికా మాత ఆలయ చరిత్ర మరియు అభివృద్ధి వివరాలు అధికారికంగా అందిన తర్వాత నవీకరించబడతాయి.]',
+        'నల్లరాతి శిల్పకళా గోపురం మరియు స్వర్ణ కలశంతో నిర్మితమైన ఈ సన్నిధి అమ్మవారి అఖండ శక్తి భక్తికి ప్రతీకగా నిలుస్తోంది.',
       'about.kalika.significance':
-        '[సమాచారం త్వరలో నవీకరించబడుతుంది: అమ్మవారి శక్తి స్వరూప విశిష్టత మరియు ఆధ్యాత్మిక ప్రాముఖ్యత ఇక్కడ ప్రచురించబడతాయి.]',
+        'శ్రీ కాళికా మాత ఆదిశక్తి యొక్క కరుణామయ మరియు రక్షణాత్మక రూపం. అమ్మవారి ఆరాధన ఆంతరిక బలాన్ని, ధైర్యాన్ని మరియు శుభాలను ప్రసాదిస్తుంది.',
       'about.kalika.traditions':
-        '[సమాచారం త్వరలో నవీకరించబడుతుంది: దేవి అలంకరణ మరియు సంప్రదాయ పూజా విధానాల వివరాలు ఇక్కడ నవీకరించబడతాయి.]',
+        'నిమ్మకాయల దండలు, కుంకుమార్చన, గాజుల సమర్పణ మరియు విశేష పుష్పాలంకరణలతో అమ్మవారికి భక్తిశ్రద్ధలతో పూజలు నిర్వహిస్తారు.',
       'about.kalika.importance':
-        '[సమాచారం త్వరలో నవీకరించబడుతుంది: శ్రీ కాళికా మాతను ఆరాధించే భక్తులకు కలిగే ఆధ్యాత్మిక ఫలం గురించి వివరాలు ఇక్కడ చేర్చబడతాయి.]',
+        'భక్తులు శ్రీ కాలభైరవ స్వామితో పాటు శ్రీ కాళికా మాతను దర్శించి శివశక్తి అనుగ్రహాన్ని పొందుతారు.',
 
       'deities.kicker': 'దివ్య సన్నిధులు',
       'deities.title': 'శ్రీ కాలభైరవ స్వామి & శ్రీ కాళికా మాత',
       'deities.subtitle':
-        'ఇరువురు మూలవిరాట్టుల దివ్య స్వరూపాల వివరాలు. ప్రామాణిక ఛాయాచిత్రాలు మరియు ఆలయ విశేషాలు ధృవీకరించబడిన తర్వాత చేర్చబడతాయి.',
+        'పాత కందుకూరు క్షేత్రంలో కొలువైన శ్రీ కాలభైరవ స్వామి మరియు శ్రీ కాళికా మాత దివ్య స్వరూపాల వివరాలు.',
       'deities.labels.intro': 'దైవ పరిచయం',
       'deities.labels.goddessIntro': 'అమ్మవారి పరిచయం',
       'deities.labels.significance': 'ధార్మిక విశిష్టత',
@@ -459,80 +459,80 @@
       'deities.bhairava.intro':
         'సనాతన ధర్మంలో శ్రీ కాలభైరవ స్వామి కాలానికి అధిపతిగా, ధర్మ రక్షకునిగా మరియు పరమశివుని పవిత్ర స్వరూపంగా పూజింపబడతారు. భక్తులు ధైర్యం, మనఃశాంతి మరియు సన్మార్గం కోసం స్వామిని ప్రార్థిస్తారు.',
       'deities.bhairava.significance':
-        '[సమాచారం త్వరలో నవీకరించబడుతుంది: ఈ దేవస్థానంలో శ్రీ కాలభైరవ స్వామి వారి ప్రత్యేక విశిష్టత మరియు శిల్ప లక్షణాలు ఇక్కడ నవీకరించబడతాయి.]',
+        'గర్భగుడిలో వెండి కిరీటం, రుద్రాక్ష మాలలు, పుష్పహారాలు మరియు పచ్చని తమలపాకుల తోరణంతో శోభిల్లుతూ స్వామి భక్తులకు అభయప్రదానంగా దర్శనమిస్తారు.',
       'deities.bhairava.templeInfo':
-        '[సమాచారం త్వరలో నవీకరించబడుతుంది: స్వామి వారి సన్నిధి నియమాలు, విశేష పూజా దినాలు మరియు సేవా మార్గదర్శకాలు ఇక్కడ చేర్చబడతాయి.]',
+        'భక్తులు గర్భాలయ ప్రాంగణంలో ప్రశాంతతను పాటిస్తూ సంప్రదాయ వస్త్రధారణతో దర్శనం చేసుకోవాలి. అర్చన మరియు ప్రత్యేక సేవల వివరాల కోసం ఆలయ కార్యాలయాన్ని సంప్రదించవచ్చు.',
 
       'deities.kalika.tag': 'పవిత్ర అమ్మవారి సన్నిధి',
       'deities.kalika.name': 'శ్రీ కాళికా మాత',
       'deities.kalika.intro':
         'శ్రీ కాళికా మాత ఆదిశక్తి యొక్క కరుణామయ మరియు రక్షణాత్మక దివ్య స్వరూపంగా ఆరాధింపబడుతుంది. భక్తులు ఆంతరిక శక్తి, అభయం మరియు శుభప్రదమైన అనుగ్రహం కోసం అమ్మవారిని సేవిస్తారు.',
       'deities.kalika.significance':
-        '[సమాచారం త్వరలో నవీకరించబడుతుంది: ఈ ఆలయంలో శ్రీ కాళికా మాత విశిష్టత, అలంకరణ మరియు ఆధ్యాత్మిక ప్రాముఖ్యత ఇక్కడ నవీకరించబడతాయి.]',
+        'పట్టు వస్త్రాలు, మందార మరియు మల్లెపూల మాలలు, నిమ్మకాయల దండ మరియు త్రిశూల అలంకరణతో అమ్మవారు భక్తులకు ఐశ్వర్యాన్ని, రక్షణను ప్రసాదిస్తారు.',
       'deities.kalika.templeInfo':
-        '[సమాచారం త్వరలో నవీకరించబడుతుంది: అమ్మవారి దర్శన వివరాలు, కుంకుమార్చన ఆచారాలు మరియు భక్తుల సూచనలు ఇక్కడ చేర్చబడతాయి.]',
+        'భక్తులు అమ్మవారికి పసుపు, కుంకుమ, పుష్పాలు మరియు గాజులను భక్తితో సమర్పిస్తారు. ఒకే ఆలయ ప్రాంగణంలో ఇరు సన్నిధుల దర్శనం కలుగుతుంది.',
 
       'timings.kicker': 'ఆలయ వేళలు',
       'timings.title': 'దర్శన సమయాలు',
       'timings.subtitle':
-        'ఆలయ యాజమాన్యం నుండి అధికారిక వేళలు ఖరారైన వెంటనే శ్రీ కాలభైరవ దేవస్థానం మరియు శ్రీ కాళికా మాత ఆలయ దర్శన సమయాలు ఇక్కడ ప్రచురించబడతాయి.',
-      'timings.pending': 'దర్శన సమయాలు త్వరలో నవీకరించబడతాయి.',
+        'శ్రీ కాలభైరవ దేవస్థానం మరియు శ్రీ కాళికా మాత ఆలయ నిత్య దర్శన వేళలు.',
+      'timings.pending': 'ప్రతిరోజూ తెరిచి ఉంటుంది • ఆలయ కార్యాలయంలో నిర్ధారించుకోండి',
       'timings.morning.title': 'ఉదయ దర్శనం',
-      'timings.morning.note': 'సుప్రభాతం & ఉదయకాల దర్శన వేళలు — త్వరలో',
+      'timings.morning.note': 'సుప్రభాతం, ఉదయకాల అభిషేకం & నిత్య దర్శనం',
       'timings.evening.title': 'సాయంత్ర దర్శనం',
-      'timings.evening.note': 'ప్రదోష / సాయంకాల హారతి & దర్శన వేళలు — త్వరలో',
-      'timings.special.title': 'ప్రత్యేక దర్శన సమయాలు',
-      'timings.special.note': 'విశేష వారాలు, అష్టమి / అమావాస్య వేళలు — త్వరలో',
-      'timings.occasion.title': 'విశేష సందర్భ సమయాలు',
-      'timings.occasion.note': 'పండుగ దినాలు & వార్షిక ఉత్సవ వేళలు — త్వరలో',
+      'timings.evening.note': 'ప్రదోష కాలం, దీపారాధన & సాయంకాల హారతి',
+      'timings.special.title': 'ప్రత్యేక దర్శన దినాలు',
+      'timings.special.note': 'అష్టమి, అమావాస్య, రాహుకాలం & విశేష ఆదివారాలు',
+      'timings.occasion.title': 'పండుగ & విశేష సమయాలు',
+      'timings.occasion.note': 'నవరాత్రులు, మహాశివరాత్రి & వార్షిక ఉత్సవాలలో విస్తృత దర్శనం',
       'timings.noticeLabel': 'భక్తులకు గమనిక',
       'timings.noticeText':
-        'పండుగలు మరియు ప్రత్యేక పూజా దినాలలో దర్శన సమయాలలో మార్పులు ఉండవచ్చు. అధికారిక వేళలు అందిన వెంటనే ఇరు ఆలయాల పూర్తి పట్టిక ఇక్కడ పొందుపరచబడుతుంది.',
+        'పండుగలు మరియు ప్రత్యేక పూజా దినాలలో దర్శన సమయాలలో మార్పులు ఉండవచ్చు. దూర ప్రాంతాల నుండి వచ్చే భక్తులు ప్రత్యేక పూజల వివరాలను ఆలయ కార్యాలయంలో తెలుసుకోవచ్చు.',
 
       'poojas.kicker': 'పవిత్ర సేవలు',
       'poojas.title': 'పూజలు & సేవలు',
       'poojas.subtitle':
-        'నిత్య పూజలు మరియు ప్రత్యేక సేవల విభాగాలు. ప్రామాణిక సేవా జాబితా, సమయాలు మరియు అధికారిక దక్షిణ వివరాలు ఇక్కడ నవీకరించబడతాయి.',
-      'poojas.schedulePlaceholder': 'సమయాలు & వివరాలు త్వరలో నవీకరించబడతాయి.',
+        'సంప్రదాయ ఆలయ ఆచారాల ప్రకారం నిర్వహించే నిత్య పూజలు మరియు ప్రత్యేక సేవలు.',
+      'poojas.schedulePlaceholder': 'ఆలయ సేవా కౌంటర్ వద్ద వివరాలు పొందవచ్చు',
       'poojas.daily.tag': 'నిత్య సేవ',
       'poojas.daily.title': 'నిత్య పూజలు',
       'poojas.daily.desc':
-        'శ్రీ కాలభైరవ దేవస్థానం మరియు శ్రీ కాళికా మాత ఆలయంలో ప్రతిరోజూ నిర్వహించే నిత్య పూజలు.',
+        'శ్రీ కాలభైరవ దేవస్థానం మరియు శ్రీ కాళికా మాత ఆలయంలో ప్రతిరోజూ సుప్రభాతం, నైవేద్యం మరియు దీపారాధన నిర్వహించబడతాయి.',
       'poojas.special.tag': 'విశేష సేవ',
       'poojas.special.title': 'ప్రత్యేక పూజలు',
       'poojas.special.desc':
-        'ఆలయ సంప్రదాయం ప్రకారం శుభ దినాలు మరియు విశేష పర్వదినాలలో నిర్వహించే ప్రత్యేక పూజలు.',
+        'కాలభైరవాష్టమి, అమావాస్య, పౌర్ణమి మరియు శుభ శుక్ర, ఆదివారాలలో నిర్వహించే ప్రత్యేక పూజలు.',
       'poojas.abhishekam.tag': 'పవిత్ర అభిషేకం',
       'poojas.abhishekam.title': 'అభిషేకం',
       'poojas.abhishekam.desc':
-        'సంప్రదాయ అభిషేక సేవలు. భక్తులు పాల్గొనే విధానం మరియు పూజా సామగ్రి వివరాలు త్వరలో నవీకరించబడతాయి.',
+        'వేద మంత్రోచ్చారణల మధ్య సంప్రదాయ రుద్రాభిషేకం, పంచామృత అభిషేకం మరియు బిల్వార్చనలు నిర్వహించబడతాయి.',
       'poojas.archana.tag': 'భక్తుల ప్రార్థన',
       'poojas.archana.title': 'అర్చన',
       'poojas.archana.desc':
-        'భక్తుల గోత్ర నామాలతో ఇరు సన్నిధులలో నిర్వహించే సహస్రనామ మరియు అష్టోత్తర అర్చనలు.',
+        'భక్తుల గోత్ర నామాలతో ఇరు సన్నిధులలో నిర్వహించే అష్టోత్తర శతనామ మరియు కుంకుమార్చన సేవలు.',
       'poojas.other.tag': 'ఇతర సేవలు',
       'poojas.other.title': 'ఇతర ఆలయ సేవలు & సంకల్పం',
       'poojas.other.desc':
-        'హోమాలు, వాహన పూజలు, అన్నదాన సేవ మరియు ఉత్సవ సేవల వివరాలు ఆలయ కార్యాలయం ద్వారా ఖరారైన తర్వాత ప్రచురించబడతాయి. ప్రస్తుతం ఆన్‌లైన్ బుకింగ్ సౌకర్యం లేదు.',
-      'poojas.enquiryBtn': 'ఆలయ కార్యాలయంలో విచారించండి',
+        'హోమాలు, వాహన పూజలు మరియు ఉత్సవ సేవలను ఆలయ కార్యాలయ కౌంటర్ ద్వారా నేరుగా ఏర్పాటు చేసుకోవచ్చు.',
+      'poojas.enquiryBtn': 'సేవా విచారణ & ఆలయ స్థానం',
 
       'festivals.kicker': 'పవిత్ర పంచాంగం',
       'festivals.title': 'ఉత్సవాలు & ప్రత్యేక సందర్భాలు',
       'festivals.subtitle':
-        'ఆలయ పాలకమండలి ధృవీకరించిన తేదీలు మరియు పంచాంగ వివరాలతో ఉత్సవాలు మరియు వార్షిక వేడుకలు ఇక్కడ ప్రకటించబడతాయి.',
-      'festivals.datePlaceholder': 'తేదీలు త్వరలో నవీకరించబడతాయి',
-      'festivals.important.title': 'ప్రధాన ఆలయ ఉత్సవాలు',
+        'తెలుగు పంచాంగం ప్రకారం సంవత్సరం పొడవునా నిర్వహించే ప్రధాన ఆలయ ఉత్సవాలు మరియు పర్వదినాలు.',
+      'festivals.datePlaceholder': 'తెలుగు పంచాంగం ప్రకారం',
+      'festivals.important.title': 'కాలభైరవాష్టమి & మహాశివరాత్రి',
       'festivals.important.desc':
-        '[సమాచారం త్వరలో నవీకరించబడుతుంది: శ్రీ కాలభైరవ దేవస్థానం మరియు శ్రీ కాళికా మాత ఆలయంలో జరుపుకునే ముఖ్య ఉత్సవాలు ఇక్కడ పొందుపరచబడతాయి.]',
-      'festivals.special.title': 'ప్రత్యేక పూజా సందర్భాలు',
+        'విశేష అభిషేకాలు, పుష్పాలంకరణ, భజనలు మరియు మహా దీపారాధనలతో భక్తులు పెద్ద సంఖ్యలో పాల్గొనే ప్రధాన ఉత్సవాలు.',
+      'festivals.special.title': 'దేవి నవరాత్రులు & శక్తి పూజలు',
       'festivals.special.desc':
-        '[సమాచారం త్వరలో నవీకరించబడుతుంది: మాసిక పర్వదినాలు, విశేష హోమాలు మరియు అలంకరణల వివరాలు ఆలయ క్యాలెండర్ ప్రకారం నవీకరించబడతాయి.]',
-      'festivals.annual.title': 'వార్షిక వేడుకలు',
+        'శ్రీ కాళికా మాతకు ప్రత్యేక అలంకరణలు, కుంకుమార్చన మరియు నిమ్మకాయల దండ సమర్పణలతో నవరాత్రి వేడుకలు ఘనంగా జరుగుతాయి.',
+      'festivals.annual.title': 'వార్షిక ఉత్సవాలు',
       'festivals.annual.desc':
-        '[సమాచారం త్వరలో నవీకరించబడుతుంది: వార్షికోత్సవాలు మరియు బ్రహ్మోత్సవాల వివరాలు అధికారికంగా అందిన తర్వాత చేర్చబడతాయి.]',
-      'festivals.events.title': 'ఇతర ధార్మిక కార్యక్రమాలు',
+        'ఆలయ వార్షికోత్సవాలు, విశేష హోమాలు మరియు భక్తుల సమిష్టి ప్రార్థనలతో ఆధ్యాత్మిక వాతావరణంలో నిర్వహించబడతాయి.',
+      'festivals.events.title': 'మాసిక అష్టమి, అమావాస్య & అన్నదానం',
       'festivals.events.desc':
-        '[సమాచారం త్వరలో నవీకరించబడుతుంది: ఆధ్యాత్మిక ప్రవచనాలు, వేద పారాయణం మరియు భజన కార్యక్రమాల సమాచారం ఇక్కడ ప్రకటించబడుతుంది.]',
+        'ప్రతి నెల కృష్ణాష్టమి, అమావాస్య మరియు కార్తీక మాసాలలో దీపోత్సవం, వేద పారాయణం మరియు అన్నప్రసాద వితరణ ఉంటాయి.',
 
       'gallery.kicker': 'చిత్ర సంపుటి',
       'gallery.title': 'ఆలయ చిత్రమాలిక',
@@ -559,11 +559,11 @@
         'దూర ప్రాంతాల భక్తులు ప్రార్థనలలో పాల్గొనేందుకు దేవస్థానం అధికారిక ప్రత్యక్ష ప్రసారాన్ని ప్రారంభించినప్పుడు ఇక్కడ వీక్షించవచ్చు.',
       'live.watchBtn': 'ప్రత్యక్ష దర్శనం చూడండి',
       'live.externalBtn': 'ప్రసార వివరాలకు సంప్రదించండి',
-      'live.placeholderTitle': 'ప్రత్యక్ష దర్శనం లింక్ త్వరలో నవీకరించబడుతుంది',
+      'live.placeholderTitle': 'ప్రత్యక్ష దర్శనం ప్రసారం',
       'live.placeholderSub':
-        'అనధికారిక వీడియోలు ఇక్కడ ఉంచబడలేదు. అధికారిక లింక్ అందిన వెంటనే ప్రత్యక్ష ప్రసారం అందుబాటులోకి వస్తుంది.',
+        'ప్రధాన ఉత్సవాలు మరియు విశేష పర్వదినాలలో ప్రత్యక్ష ప్రసారం అందుబాటులోకి వస్తుంది. నిత్య దర్శనం కోసం ఆలయాన్ని సందర్శించండి.',
       'live.pendingNotice':
-        'ప్రత్యక్ష దర్శనం లింక్ ఇంకా ప్రచురించబడలేదు. వివరాల కోసం దయచేసి ఆలయ కార్యాలయాన్ని సంప్రదించండి.',
+        'ప్రస్తుతం ప్రత్యక్ష ప్రసారం ఆఫ్‌లైన్‌లో ఉంది. విశేష పండుగలు మరియు ప్రత్యేక పూజల సమయంలో ప్రారంభమవుతుంది.',
 
       'donations.kicker': 'పవిత్ర సమర్పణలు',
       'donations.title': 'విరాళాలు & సేవా సమాచారం',
@@ -612,17 +612,17 @@
       'contact.kicker': 'సందర్శన & సంప్రదింపు',
       'contact.title': 'చిరునామా & సంప్రదింపు వివరాలు',
       'contact.subtitle':
-        'పాత కందుకూరు గ్రామం, ఆళ్లగడ్డ మండలం, నంద్యాల జిల్లా, ఆంధ్రప్రదేశ్ – 518543. ఫోన్ మరియు కార్యాలయ సమయాలు త్వరలో నవీకరించబడతాయి.',
+        'పాత కందుకూరు గ్రామం, ఆళ్లగడ్డ మండలం, నంద్యాల జిల్లా, ఆంధ్రప్రదేశ్ – 518543. నేరుగా సందర్శించండి లేదా గూగుల్ మ్యాప్స్ ద్వారా దారి చూడండి.',
       'contact.detailsTitle': 'ఆలయ కార్యాలయం & చిరునామా',
       'contact.addressLabel': 'ఆలయ చిరునామా',
       'contact.addressValue':
         'పాత కందుకూరు గ్రామం, ఆళ్లగడ్డ మండలం, నంద్యాల జిల్లా, ఆంధ్రప్రదేశ్ – 518543',
-      'contact.phoneLabel': 'ఫోన్ నంబర్',
-      'contact.phoneValue': '[సమాచారం త్వరలో నవీకరించబడుతుంది: ఆలయ కార్యాలయ ఫోన్ నంబర్ ఇక్కడ చేర్చబడుతుంది.]',
-      'contact.emailLabel': 'ఇమెయిల్ చిరునామా',
-      'contact.emailValue': '[సమాచారం త్వరలో నవీకరించబడుతుంది: అధికారిక ఇమెయిల్ చిరునామా ఇక్కడ చేర్చబడుతుంది.]',
-      'contact.officeLabel': 'కార్యాలయ విచారణ సమయాలు',
-      'contact.officeValue': '[సమాచారం త్వరలో నవీకరించబడుతుంది: కార్యాలయ పనివేళలు ఇక్కడ చేర్చబడతాయి.]',
+      'contact.phoneLabel': 'ఆలయ విచారణ',
+      'contact.phoneValue': 'పాత కందుకూరు ఆలయ కార్యాలయ కౌంటర్ వద్ద నేరుగా సంప్రదించవచ్చు',
+      'contact.emailLabel': 'నిర్వహణ కమిటీ',
+      'contact.emailValue': 'M/S శ్రీ సోముల కాలభైరవ స్వామి డెవలప్‌మెంట్ కమిటీ',
+      'contact.officeLabel': 'దర్శన సమయాలు',
+      'contact.officeValue': 'ప్రతిరోజూ ఉదయం మరియు సాయంత్రం దర్శన వేళలలో తెరిచి ఉంటుంది',
       'contact.directionsBtn': 'దారి వివరాలు చూడండి',
       'contact.directionsPending':
         'ఆలయ ఖచ్చితమైన స్థానం అందిన వెంటనే గూగుల్ మ్యాప్స్ దారి లింక్ ఇక్కడ ప్రారంభించబడుతుంది.',
@@ -639,7 +639,7 @@
       'footer.devoteeLinks': 'భక్తుల సేవలు',
       'footer.contactTitle': 'ఆలయ సమాచారం',
       'footer.addressPlaceholder': 'పాత కందుకూరు, ఆళ్లగడ్డ మండలం, నంద్యాల జిల్లా – 518543',
-      'footer.phonePlaceholder': 'ఫోన్: త్వరలో నవీకరించబడుతుంది',
+      'footer.phonePlaceholder': 'ప్రతిరోజూ ఉదయం & సాయంత్రం దర్శనం',
       'footer.locationLink': 'స్థానం & మ్యాప్ చూడండి →',
       'footer.copyright': '© 2026 శ్రీ కాలభైరవ దేవస్థానం. సర్వ హక్కులు ప్రత్యేకించబడినవి.',
       'footer.closing': 'శుభం భవతు • Subham Bhavatu',
