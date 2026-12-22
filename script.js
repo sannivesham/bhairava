@@ -55,10 +55,6 @@
       'hero.quickDonate': 'Donations',
       'hero.quickLocation': 'Temple Location',
 
-      'intro.subtitle': 'Sri Kalika Matha Temple • Patha Kandukuru',
-      'intro.entering': 'Entering Sacred Sanctum...',
-      'intro.skip': 'Enter Temple →',
-
       'images.heroMainAlt': 'Sri Kala Bhairava Devasthanam Sacred Sanctum Photograph',
       'images.heroMainLabel': 'Sri Kala Bhairava Hero Photograph',
       'images.heroArchAlt': 'Sri Kala Bhairava Devasthanam Temple Architecture',
@@ -398,10 +394,6 @@
       'hero.quickLive': 'ప్రత్యక్ష దర్శనం',
       'hero.quickDonate': 'విరాళాలు',
       'hero.quickLocation': 'ఆలయ చిరునామా',
-
-      'intro.subtitle': 'శ్రీ కాళికా మాత ఆలయం • పాత కందుకూరు',
-      'intro.entering': 'పవిత్ర సన్నిధిలోకి ప్రవేశిస్తున్నాము...',
-      'intro.skip': 'ఆలయంలోకి ప్రవేశించండి →',
 
       'images.heroMainAlt': 'శ్రీ కాలభైరవ దేవస్థానం ప్రధాన చిత్రం',
       'images.heroMainLabel': 'శ్రీ కాలభైరవ ప్రధాన చిత్రం',
@@ -1196,44 +1188,10 @@
     reveals.forEach((el) => observer.observe(el));
   }
 
-  /* ==================== DEVOTIONAL WELCOME INTRO ==================== */
-  function initSiteIntro() {
-    const intro = document.getElementById('site-intro');
-    if (!intro || intro.hidden) return;
-
-    const skipBtn = document.getElementById('intro-skip-btn');
-    let autoTimer = null;
-    let dismissed = false;
-
-    const dismissIntro = () => {
-      if (dismissed) return;
-      dismissed = true;
-      if (autoTimer) clearTimeout(autoTimer);
-      intro.classList.add('is-leaving');
-      setTimeout(() => {
-        intro.hidden = true;
-        document.body.classList.remove('intro-open');
-      }, 720);
-    };
-
-    if (skipBtn) {
-      skipBtn.addEventListener('click', dismissIntro);
-    }
-
-    document.addEventListener('keydown', (e) => {
-      if (!intro.hidden && e.key === 'Escape') {
-        dismissIntro();
-      }
-    });
-
-    autoTimer = setTimeout(dismissIntro, 2900);
-  }
-
   /* ==================== INITIALIZE ==================== */
   document.addEventListener('DOMContentLoaded', () => {
     initImagePlaceholders();
     initLanguageSwitcher();
-    initSiteIntro();
     initNavigation();
     initGallery();
     initMobilePhotoPreview();
