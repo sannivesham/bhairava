@@ -2050,12 +2050,11 @@ ul, ol {
 /* ==========================================================================
    MOBILE APP-STYLE HUB & DEDICATED SUBPAGES
    Desktop (>= 900px) preserves the original design untouched.
-   Mobile (<= 899px) renders the dedicated simplified hub & bottom navigation.
+   Mobile (<= 899px) renders the dedicated simplified hub & subpages.
    ========================================================================== */
 
 @media (min-width: 900px) {
   .mobile-hub,
-  .mobile-bottom-nav,
   .drawer-list-mobile {
     display: none !important;
   }
@@ -2069,10 +2068,6 @@ ul, ol {
 
   :root {
     --header-height: 64px;
-  }
-
-  body {
-    padding-bottom: calc(68px + env(safe-area-inset-bottom, 0px));
   }
 
   .container {
@@ -2144,7 +2139,7 @@ ul, ol {
 
   .back-to-top {
     right: 1rem;
-    bottom: calc(80px + env(safe-area-inset-bottom, 0px));
+    bottom: calc(1rem + env(safe-area-inset-bottom, 0px));
   }
 
   .site-footer {
@@ -2441,63 +2436,6 @@ ul, ol {
 .m-photo-controls .btn {
   padding: 0.48rem 0.95rem;
   font-size: 0.84rem;
-}
-
-/* ==================== MOBILE BOTTOM NAVIGATION BAR ==================== */
-.mobile-bottom-nav {
-  position: fixed;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  width: 100%;
-  max-width: 100%;
-  z-index: 920;
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  padding-bottom: env(safe-area-inset-bottom, 0px);
-  background: rgba(255, 253, 247, 0.97);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
-  border-top: 1px solid var(--gold);
-  box-shadow: 0 -6px 20px rgba(43, 24, 75, 0.08);
-}
-
-.bottom-nav-item {
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 0.2rem;
-  min-width: 0;
-  min-height: 60px;
-  padding: 0.35rem 0.2rem;
-  font-size: 0.72rem;
-  font-weight: 600;
-  color: var(--text-muted);
-  transition: color var(--transition);
-}
-
-.bottom-nav-item span {
-  max-width: 100%;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
-
-.bottom-nav-item.active {
-  color: var(--purple);
-  font-weight: 700;
-}
-
-.bottom-nav-item.active::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  width: 34px;
-  height: 2.5px;
-  border-radius: 0 0 3px 3px;
-  background: var(--gold);
 }
 
 /* ==================== DEDICATED SUBPAGES ==================== */
