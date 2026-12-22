@@ -632,6 +632,80 @@ ul, ol {
   }
 }
 
+.hero-mantra {
+  display: inline-block;
+  font-family: var(--font-telugu-serif);
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--purple-deep);
+  padding: 0.28rem 0.85rem;
+  margin-bottom: 0.65rem;
+  border-radius: 999px;
+  background: rgba(255, 253, 247, 0.82);
+  border: 1px solid rgba(198, 164, 90, 0.52);
+  letter-spacing: 0.01em;
+}
+
+.hero-intro-highlights {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.m-intro-highlights {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.4rem;
+  margin-bottom: 1.1rem;
+}
+
+.intro-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.28rem 0.72rem;
+  border-radius: 999px;
+  background: rgba(255, 253, 247, 0.9);
+  border: 1px solid rgba(198, 164, 90, 0.45);
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--purple-deep);
+}
+
+.intro-chip::before {
+  content: '';
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--gold);
+  flex-shrink: 0;
+}
+
+.hero-intro-animate > * {
+  animation: heroFadeUp 620ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.hero-intro-animate > *:nth-child(2) { animation-delay: 50ms; }
+.hero-intro-animate > *:nth-child(3) { animation-delay: 100ms; }
+.hero-intro-animate > *:nth-child(4) { animation-delay: 140ms; }
+.hero-intro-animate > *:nth-child(5) { animation-delay: 180ms; }
+.hero-intro-animate > *:nth-child(6) { animation-delay: 220ms; }
+.hero-intro-animate > *:nth-child(7) { animation-delay: 260ms; }
+.hero-intro-animate > *:nth-child(8) { animation-delay: 300ms; }
+
+@keyframes heroFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
 .sacred-eyebrow {
   display: inline-block;
   font-size: 0.78rem;
@@ -1953,6 +2027,10 @@ ul, ol {
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+
+  .hero-intro-animate > * {
+    animation: none !important;
   }
 
   .js-enhanced .reveal {

@@ -44,7 +44,10 @@
       'hero.title': 'Sri Kala Bhairava Devasthanam',
       'hero.coTemple': 'Also featuring Sri Kalika Matha Temple • శ్రీ కాళికా మాత ఆలయం',
       'hero.tagline':
-        'A sacred sanctuary of devotion, Dharma, and spiritual peace in Patha Kandukuru, Allagadda Mandal — welcoming devotees for darshan, archana, and prayer.',
+        'Welcome to the sacred kshetram of Sri Kala Bhairava Swami and Sri Kalika Matha in Patha Kandukuru, Allagadda Mandal. Revered as the protector of Dharma and bestower of fearlessness, this peaceful sanctuary unites Shiva–Shakti grace through daily archana, sacred festivals, and serene darshan for every visiting devotee.',
+      'hero.chip1': 'Shiva–Shakti Kshetram',
+      'hero.chip2': 'Daily Nitya Poojas',
+      'hero.chip3': 'Patha Kandukuru, AP',
       'hero.ctaPrimary': 'Explore the Temples',
       'hero.ctaSecondary': 'Darshan Timings',
       'hero.quickPoojas': 'Poojas & Sevas',
@@ -307,7 +310,7 @@
       'footer.closing': 'Subham Bhavatu • శుభం భవతు',
 
       'mobile.hero.intro':
-        'Featuring Sri Kalika Matha Temple • A serene sanctuary of devotion, sacred tradition, and spiritual peace.',
+        'Welcome to the sacred abode of Sri Kala Bhairava Swami & Sri Kalika Matha in Patha Kandukuru — a peaceful sanctuary of daily archana, timeless devotion, and divine grace.',
       'mobile.hero.cta': 'Explore Temple',
       'mobile.exploreTemples.title': 'Our Temples',
       'mobile.exploreTemples.bhairavaIntro':
@@ -382,7 +385,10 @@
       'hero.title': 'శ్రీ కాలభైరవ దేవస్థానం',
       'hero.coTemple': 'శ్రీ కాళికా మాత ఆలయంతో కూడిన పవిత్ర క్షేత్రం • Sri Kalika Matha Temple',
       'hero.tagline':
-        'పాత కందుకూరు, ఆళ్లగడ్డ మండలంలోని భక్తి, ధర్మం మరియు ఆధ్యాత్మిక శాంతికి నిలయమైన పవిత్ర క్షేత్రం — దర్శనం మరియు ప్రార్థనల కోసం భక్తులకు స్వాగతం.',
+        'నంద్యాల జిల్లా, ఆళ్లగడ్డ మండలం, పాత కందుకూరులో కొలువైన శ్రీ కాలభైరవ స్వామి మరియు శ్రీ కాళికా మాత దివ్య క్షేత్రానికి భక్తులకు సాదర స్వాగతం. ధర్మ రక్షకుడు, అభయప్రదాత అయిన శ్రీ కాలభైరవ స్వామి మరియు కరుణామయి శ్రీ కాళికా మాత శివశక్తి అనుగ్రహంతో నిత్య పూజలు, విశేష ఉత్సవాలు మరియు ప్రశాంత దర్శనాన్ని ప్రసాదిస్తున్నారు.',
+      'hero.chip1': 'శివ–శక్తి క్షేత్రం',
+      'hero.chip2': 'నిత్య పూజలు & హారతి',
+      'hero.chip3': 'పాత కందుకూరు, ఆం.ప్ర.',
       'hero.ctaPrimary': 'ఆలయ విశేషాలు చూడండి',
       'hero.ctaSecondary': 'దర్శన సమయాలు',
       'hero.quickPoojas': 'పూజలు & సేవలు',
@@ -645,7 +651,7 @@
       'footer.closing': 'శుభం భవతు • Subham Bhavatu',
 
       'mobile.hero.intro':
-        'శ్రీ కాళికా మాత ఆలయంతో • భక్తి, సనాతన సంప్రదాయం మరియు ఆధ్యాత్మిక శాంతికి నిలయమైన పవిత్ర క్షేత్రం.',
+        'పాత కందుకూరులో కొలువైన శ్రీ కాలభైరవ స్వామి & శ్రీ కాళికా మాత పవిత్ర సన్నిధికి స్వాగతం — నిత్య అర్చన, భక్తి మరియు దైవ అనుగ్రహానికి నిలయం.',
       'mobile.hero.cta': 'ఆలయాన్ని అన్వేషించండి',
       'mobile.exploreTemples.title': 'ఆలయ సన్నిధులు',
       'mobile.exploreTemples.bhairavaIntro':
